@@ -1,0 +1,4351 @@
+{
+ "groups": [
+  {
+   "id": "1a248c2f47905b90a_t1",
+   "name": "PRIMERO A",
+   "subject": "Biología",
+   "grado": "1",
+   "trimestre": "1",
+   "students": [
+    {
+     "id": "1a248c2f47aa10d91",
+     "name": "AGUILAR GOMEZ ELVIA YAMILETH",
+     "qrCode": "8VT853",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024002"
+    },
+    {
+     "id": "1a248c2f47b2a04ea",
+     "name": "CHAVEZ SANTIAGO PAOLA MAYTE",
+     "qrCode": "H6VKSV",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024003"
+    },
+    {
+     "id": "1a248c2f47cbc9a90",
+     "name": "CRUZ VILLEGAS AZUL KARELY",
+     "qrCode": "9W6WXF",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024004"
+    },
+    {
+     "id": "1a248c2f47d00ff47",
+     "name": "FABIAN VALLADARES YAHIR EDUARDO",
+     "qrCode": "4HT949",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024005"
+    },
+    {
+     "id": "1a248c2f47e530a23",
+     "name": "GARCIA CORTES CARLOS ERNESTO",
+     "qrCode": "BMZADZ",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024006"
+    },
+    {
+     "id": "1a248c2f47f795f4b",
+     "name": "GARCIA RIVERO LUIS ARIEL",
+     "qrCode": "LS43K4",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024007"
+    },
+    {
+     "id": "1a248c2f4802eac83",
+     "name": "HINOJOSA SALDAÑA DULCE NATALY",
+     "qrCode": "VPVSRV",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024008"
+    },
+    {
+     "id": "1a248c2f48142f9e7",
+     "name": "INES MENDOZA IKER ADRIAN",
+     "qrCode": "JASW6S",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024009"
+    },
+    {
+     "id": "1a248c2f48273824d",
+     "name": "JUAREZ RAMIREZ MARISOL LORENA",
+     "qrCode": "4FRM59",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024010"
+    },
+    {
+     "id": "1a248c2f483860bbb",
+     "name": "LUIS RAMIREZ SAMANTHA VALERIA",
+     "qrCode": "VLSW7L",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024011"
+    },
+    {
+     "id": "1a248c2f4840772c9",
+     "name": "MARTINEZ SORIANO JIMENA VICTORIA",
+     "qrCode": "UQNDW2",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024012"
+    },
+    {
+     "id": "1a248c2f485086b3b",
+     "name": "MARTINEZ VASQUEZ YOATZIN AIMARA",
+     "qrCode": "DHTV9H",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024013"
+    },
+    {
+     "id": "1a248c2f48689e99d",
+     "name": "MATIAS LOPEZ ERIC JARED",
+     "qrCode": "HSWE7J",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024014"
+    },
+    {
+     "id": "1a248c2f487bc9b3d",
+     "name": "MERCADO VENTURA IRVIN SANTIAGO",
+     "qrCode": "7DPZRW",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024015"
+    },
+    {
+     "id": "1a248c2f488f68241",
+     "name": "RAMIREZ HERNANDEZ YARETZI QUETZALLI",
+     "qrCode": "BMSZ2X",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024016"
+    },
+    {
+     "id": "1a248c2f4898050c8",
+     "name": "ROBLES RODRIGUEZ JESUS ALEXANDER",
+     "qrCode": "PJ8SRV",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024017"
+    },
+    {
+     "id": "1a248c2f48ac1e4b2",
+     "name": "RODRIGUEZ PACHECO JOHAN RONALDO",
+     "qrCode": "PXGCKH",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024018"
+    },
+    {
+     "id": "1a248c2f48b383493",
+     "name": "SALGADO APARICIO MEI DENISSE",
+     "qrCode": "NCZA2N",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024019"
+    },
+    {
+     "id": "1a248c2f48c9fcdee",
+     "name": "VASQUEZ VARGAS IAN MATEO",
+     "qrCode": "HQQ6WB",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024020"
+    },
+    {
+     "id": "1a248c2f48dcf2834",
+     "name": "YESCAS MENDOZA AKEMY XIMENA",
+     "qrCode": "H289YZ",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024021"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {
+    "1a248c2f47aa10d91": "9",
+    "1a248c2f47b2a04ea": "8",
+    "1a248c2f47cbc9a90": "8",
+    "1a248c2f47d00ff47": "6",
+    "1a248c2f47e530a23": "10",
+    "1a248c2f47f795f4b": "10",
+    "1a248c2f4802eac83": "6",
+    "1a248c2f48142f9e7": "6",
+    "1a248c2f48273824d": "7",
+    "1a248c2f483860bbb": "7",
+    "1a248c2f4840772c9": "10",
+    "1a248c2f485086b3b": "9",
+    "1a248c2f48689e99d": "9",
+    "1a248c2f487bc9b3d": "9",
+    "1a248c2f488f68241": "10",
+    "1a248c2f4898050c8": "6",
+    "1a248c2f48ac1e4b2": "6",
+    "1a248c2f48b383493": "9",
+    "1a248c2f48c9fcdee": "9",
+    "1a248c2f48dcf2834": "9"
+   }
+  },
+  {
+   "id": "1a248c2f48e8a8aa2_t2",
+   "name": "PRIMERO A",
+   "subject": "Biología",
+   "grado": "1",
+   "trimestre": "2",
+   "students": [
+    {
+     "id": "1a248c2f48f7a2cdb",
+     "name": "AGUILAR GOMEZ ELVIA YAMILETH",
+     "qrCode": "8VT853",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024002"
+    },
+    {
+     "id": "1a248c2f4901fb5fd",
+     "name": "CHAVEZ SANTIAGO PAOLA MAYTE",
+     "qrCode": "H6VKSV",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024003"
+    },
+    {
+     "id": "1a248c2f49135b8c2",
+     "name": "CRUZ VILLEGAS AZUL KARELY",
+     "qrCode": "9W6WXF",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024004"
+    },
+    {
+     "id": "1a248c2f492f0cfb6",
+     "name": "FABIAN VALLADARES YAHIR EDUARDO",
+     "qrCode": "4HT949",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024005"
+    },
+    {
+     "id": "1a248c2f493189638",
+     "name": "GARCIA CORTES CARLOS ERNESTO",
+     "qrCode": "BMZADZ",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024006"
+    },
+    {
+     "id": "1a248c2f494a2ca0e",
+     "name": "GARCIA RIVERO LUIS ARIEL",
+     "qrCode": "LS43K4",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024007"
+    },
+    {
+     "id": "1a248c2f495b624f0",
+     "name": "HINOJOSA SALDAÑA DULCE NATALY",
+     "qrCode": "VPVSRV",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024008"
+    },
+    {
+     "id": "1a248c2f496c02b66",
+     "name": "INES MENDOZA IKER ADRIAN",
+     "qrCode": "JASW6S",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024009"
+    },
+    {
+     "id": "1a248c2f4975849e8",
+     "name": "JUAREZ RAMIREZ MARISOL LORENA",
+     "qrCode": "4FRM59",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024010"
+    },
+    {
+     "id": "1a248c2f498ee4e2d",
+     "name": "LUIS RAMIREZ SAMANTHA VALERIA",
+     "qrCode": "VLSW7L",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024011"
+    },
+    {
+     "id": "1a248c2f499d7ea6e",
+     "name": "MARTINEZ SORIANO JIMENA VICTORIA",
+     "qrCode": "UQNDW2",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024012"
+    },
+    {
+     "id": "1a248c2f49a44ec2c",
+     "name": "MARTINEZ VASQUEZ YOATZIN AIMARA",
+     "qrCode": "DHTV9H",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024013"
+    },
+    {
+     "id": "1a248c2f49b94edfb",
+     "name": "MATIAS LOPEZ ERIC JARED",
+     "qrCode": "HSWE7J",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024014"
+    },
+    {
+     "id": "1a248c2f49c61b8d3",
+     "name": "MERCADO VENTURA IRVIN SANTIAGO",
+     "qrCode": "7DPZRW",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024015"
+    },
+    {
+     "id": "1a248c2f49db337c4",
+     "name": "RAMIREZ HERNANDEZ YARETZI QUETZALLI",
+     "qrCode": "BMSZ2X",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024016"
+    },
+    {
+     "id": "1a248c2f49e19223e",
+     "name": "ROBLES RODRIGUEZ JESUS ALEXANDER",
+     "qrCode": "PJ8SRV",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024017"
+    },
+    {
+     "id": "1a248c2f49f21bc57",
+     "name": "RODRIGUEZ PACHECO JOHAN RONALDO",
+     "qrCode": "PXGCKH",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024018"
+    },
+    {
+     "id": "1a248c2f4a0799936",
+     "name": "SALGADO APARICIO MEI DENISSE",
+     "qrCode": "NCZA2N",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024019"
+    },
+    {
+     "id": "1a248c2f4a1c5e39e",
+     "name": "VASQUEZ VARGAS IAN MATEO",
+     "qrCode": "HQQ6WB",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024020"
+    },
+    {
+     "id": "1a248c2f4a2a6d100",
+     "name": "YESCAS MENDOZA AKEMY XIMENA",
+     "qrCode": "H289YZ",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024021"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {}
+  },
+  {
+   "id": "1a248c2f4a3d966f1_t3",
+   "name": "PRIMERO A",
+   "subject": "Biología",
+   "grado": "1",
+   "trimestre": "3",
+   "students": [
+    {
+     "id": "1a248c2f4a49e364a",
+     "name": "AGUILAR GOMEZ ELVIA YAMILETH",
+     "qrCode": "8VT853",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024002"
+    },
+    {
+     "id": "1a248c2f4a59d4256",
+     "name": "CHAVEZ SANTIAGO PAOLA MAYTE",
+     "qrCode": "H6VKSV",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024003"
+    },
+    {
+     "id": "1a248c2f4a61b94cd",
+     "name": "CRUZ VILLEGAS AZUL KARELY",
+     "qrCode": "9W6WXF",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024004"
+    },
+    {
+     "id": "1a248c2f4a785efc7",
+     "name": "FABIAN VALLADARES YAHIR EDUARDO",
+     "qrCode": "4HT949",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024005"
+    },
+    {
+     "id": "1a248c2f4a86b1cee",
+     "name": "GARCIA CORTES CARLOS ERNESTO",
+     "qrCode": "BMZADZ",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024006"
+    },
+    {
+     "id": "1a248c2f4a93432a4",
+     "name": "GARCIA RIVERO LUIS ARIEL",
+     "qrCode": "LS43K4",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024007"
+    },
+    {
+     "id": "1a248c2f4aaacf934",
+     "name": "HINOJOSA SALDAÑA DULCE NATALY",
+     "qrCode": "VPVSRV",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024008"
+    },
+    {
+     "id": "1a248c2f4ab53ae19",
+     "name": "INES MENDOZA IKER ADRIAN",
+     "qrCode": "JASW6S",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024009"
+    },
+    {
+     "id": "1a248c2f4acf75af0",
+     "name": "JUAREZ RAMIREZ MARISOL LORENA",
+     "qrCode": "4FRM59",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024010"
+    },
+    {
+     "id": "1a248c2f4ade3963a",
+     "name": "LUIS RAMIREZ SAMANTHA VALERIA",
+     "qrCode": "VLSW7L",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024011"
+    },
+    {
+     "id": "1a248c2f4aef53213",
+     "name": "MARTINEZ SORIANO JIMENA VICTORIA",
+     "qrCode": "UQNDW2",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024012"
+    },
+    {
+     "id": "1a248c2f4afe1fe51",
+     "name": "MARTINEZ VASQUEZ YOATZIN AIMARA",
+     "qrCode": "DHTV9H",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024013"
+    },
+    {
+     "id": "1a248c2f4b028228e",
+     "name": "MATIAS LOPEZ ERIC JARED",
+     "qrCode": "HSWE7J",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024014"
+    },
+    {
+     "id": "1a248c2f4b164fc3d",
+     "name": "MERCADO VENTURA IRVIN SANTIAGO",
+     "qrCode": "7DPZRW",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024015"
+    },
+    {
+     "id": "1a248c2f4b2737f34",
+     "name": "RAMIREZ HERNANDEZ YARETZI QUETZALLI",
+     "qrCode": "BMSZ2X",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024016"
+    },
+    {
+     "id": "1a248c2f4b36bb3cf",
+     "name": "ROBLES RODRIGUEZ JESUS ALEXANDER",
+     "qrCode": "PJ8SRV",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024017"
+    },
+    {
+     "id": "1a248c2f4b4f7b0b9",
+     "name": "RODRIGUEZ PACHECO JOHAN RONALDO",
+     "qrCode": "PXGCKH",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024018"
+    },
+    {
+     "id": "1a248c2f4b55772ba",
+     "name": "SALGADO APARICIO MEI DENISSE",
+     "qrCode": "NCZA2N",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024019"
+    },
+    {
+     "id": "1a248c2f4b6f29dce",
+     "name": "VASQUEZ VARGAS IAN MATEO",
+     "qrCode": "HQQ6WB",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "M",
+     "matricula": "2024020"
+    },
+    {
+     "id": "1a248c2f4b7f40cc2",
+     "name": "YESCAS MENDOZA AKEMY XIMENA",
+     "qrCode": "H289YZ",
+     "grado": "1",
+     "seccion": "A",
+     "grupo": "A",
+     "gender": "F",
+     "matricula": "2024021"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {}
+  },
+  {
+   "id": "1a248c2f4b83e8bd5_t1",
+   "name": "PRIMERO B",
+   "subject": "Biología",
+   "grado": "1",
+   "trimestre": "1",
+   "students": [
+    {
+     "id": "1a248c2f4b995e9a3",
+     "name": "ACEVEDO SANCHEZ JOSUE",
+     "qrCode": "MGS7SZ",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024097"
+    },
+    {
+     "id": "1a248c2f4ba8b5313",
+     "name": "CERQUEDA ALONSO MARJORIE YAMILETH",
+     "qrCode": "3PVQBY",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024098"
+    },
+    {
+     "id": "1a248c2f4bb57f084",
+     "name": "CRUZ MARTINEZ JORGE ELIAND",
+     "qrCode": "HLE7W5",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024099"
+    },
+    {
+     "id": "1a248c2f4bc348c04",
+     "name": "DIAZ GARCIA JESHUA ANTHONY",
+     "qrCode": "C29KMJ",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024100"
+    },
+    {
+     "id": "1a248c2f4bd1a3df6",
+     "name": "GONZALEZ PEREZ MIGUEL ISAY",
+     "qrCode": "U2DMMG",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024101"
+    },
+    {
+     "id": "1a248c2f4be42c213",
+     "name": "LOPEZ HERNANDEZ ESMERALDA",
+     "qrCode": "XDAPQE",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024102"
+    },
+    {
+     "id": "1a248c2f4bfc1a7de",
+     "name": "LOPEZ SANTIAGO XIMENA SOFIA",
+     "qrCode": "KPXW6D",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024103"
+    },
+    {
+     "id": "1a248c2f4c0b7d096",
+     "name": "MENDEZ GARCIA DIANA",
+     "qrCode": "NB4XC9",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024104"
+    },
+    {
+     "id": "1a248c2f4c140994f",
+     "name": "MIJANGOS SANCHEZ NAIIA YUMITZI",
+     "qrCode": "PP8H7B",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024105"
+    },
+    {
+     "id": "1a248c2f4c22dbb6e",
+     "name": "MONTAÑO LOPEZ WILLIAM ALEXIS",
+     "qrCode": "RYX3ZD",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024106"
+    },
+    {
+     "id": "1a248c2f4c3a4d345",
+     "name": "OROZCO AQUINO KIARA ITZAYANA",
+     "qrCode": "LVWUL7",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024107"
+    },
+    {
+     "id": "1a248c2f4c49a70d0",
+     "name": "PERALTA ESTEVA IAN",
+     "qrCode": "ELUUGG",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024108"
+    },
+    {
+     "id": "1a248c2f4c5417b2d",
+     "name": "PEREZ REBOLLAR ELIUD APOLINAR",
+     "qrCode": "7499UM",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024109"
+    },
+    {
+     "id": "1a248c2f4c6af400e",
+     "name": "RESENDIZ RIOS AYLIN RAQUEL",
+     "qrCode": "8HRV7G",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024130"
+    },
+    {
+     "id": "1a248c2f4c797f4c4",
+     "name": "RIVERA CABALLERO ESLY ELIZABETH",
+     "qrCode": "RT4EGY",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024131"
+    },
+    {
+     "id": "1a248c2f4c83dea32",
+     "name": "ROJAS PELAEZ DIEGO ALEXANDER",
+     "qrCode": "X3HX7A",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024135"
+    },
+    {
+     "id": "1a248c2f4c9d05a86",
+     "name": "SANCHEZ SANCHEZ EMILY AKANE",
+     "qrCode": "CEEB33",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024136"
+    },
+    {
+     "id": "1a248c2f4ca329d2b",
+     "name": "SANTOS SANTOS JESSICA CAMILA",
+     "qrCode": "E5JM2A",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024137"
+    },
+    {
+     "id": "1a248c2f4cb60077c",
+     "name": "VASQUEZ BARRIGA ROBERTO CARLOS",
+     "qrCode": "53VCEA",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024182"
+    },
+    {
+     "id": "1a248c2f4cc1c4bb2",
+     "name": "VAZQUEZ XALA MARIA VICTORIA",
+     "qrCode": "7HDTHZ",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024187"
+    },
+    {
+     "id": "1a248c2f4cd7894a7",
+     "name": "VENEGAS HERNANDEZ MARIA FERNANDA",
+     "qrCode": "GXZKQL",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024140"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {
+    "1a248c2f4b995e9a3": "7",
+    "1a248c2f4ba8b5313": "10",
+    "1a248c2f4bb57f084": "9",
+    "1a248c2f4bc348c04": "8",
+    "1a248c2f4bd1a3df6": "9",
+    "1a248c2f4be42c213": "8",
+    "1a248c2f4bfc1a7de": "9",
+    "1a248c2f4c0b7d096": "9",
+    "1a248c2f4c140994f": "7",
+    "1a248c2f4c22dbb6e": "9",
+    "1a248c2f4c3a4d345": "9",
+    "1a248c2f4c49a70d0": "8",
+    "1a248c2f4c5417b2d": "10",
+    "1a248c2f4c6af400e": "6",
+    "1a248c2f4c797f4c4": "9",
+    "1a248c2f4c83dea32": "8",
+    "1a248c2f4c9d05a86": "8",
+    "1a248c2f4ca329d2b": "8",
+    "1a248c2f4cb60077c": "9",
+    "1a248c2f4cc1c4bb2": "6",
+    "1a248c2f4cd7894a7": "10"
+   }
+  },
+  {
+   "id": "1a248c2f4ce5e3eb1_t2",
+   "name": "PRIMERO B",
+   "subject": "Biología",
+   "grado": "1",
+   "trimestre": "2",
+   "students": [
+    {
+     "id": "1a248c2f4cfa29f8b",
+     "name": "ACEVEDO SANCHEZ JOSUE",
+     "qrCode": "MGS7SZ",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024097"
+    },
+    {
+     "id": "1a248c2f4d0ec77a3",
+     "name": "CERQUEDA ALONSO MARJORIE YAMILETH",
+     "qrCode": "3PVQBY",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024098"
+    },
+    {
+     "id": "1a248c2f4d1329228",
+     "name": "CRUZ MARTINEZ JORGE ELIAND",
+     "qrCode": "HLE7W5",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024099"
+    },
+    {
+     "id": "1a248c2f4d2c57994",
+     "name": "DIAZ GARCIA JESHUA ANTHONY",
+     "qrCode": "C29KMJ",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024100"
+    },
+    {
+     "id": "1a248c2f4d3602bd0",
+     "name": "GONZALEZ PEREZ MIGUEL ISAY",
+     "qrCode": "U2DMMG",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024101"
+    },
+    {
+     "id": "1a248c2f4d445ee76",
+     "name": "LOPEZ HERNANDEZ ESMERALDA",
+     "qrCode": "XDAPQE",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024102"
+    },
+    {
+     "id": "1a248c2f4d5130371",
+     "name": "LOPEZ SANTIAGO XIMENA SOFIA",
+     "qrCode": "KPXW6D",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024103"
+    },
+    {
+     "id": "1a248c2f4d6d3c348",
+     "name": "MENDEZ GARCIA DIANA",
+     "qrCode": "NB4XC9",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024104"
+    },
+    {
+     "id": "1a248c2f4d734f4bd",
+     "name": "MIJANGOS SANCHEZ NAIIA YUMITZI",
+     "qrCode": "PP8H7B",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024105"
+    },
+    {
+     "id": "1a248c2f4d8bb1711",
+     "name": "MONTAÑO LOPEZ WILLIAM ALEXIS",
+     "qrCode": "RYX3ZD",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024106"
+    },
+    {
+     "id": "1a248c2f4d9db397d",
+     "name": "OROZCO AQUINO KIARA ITZAYANA",
+     "qrCode": "LVWUL7",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024107"
+    },
+    {
+     "id": "1a248c2f4da7fc1bd",
+     "name": "PERALTA ESTEVA IAN",
+     "qrCode": "ELUUGG",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024108"
+    },
+    {
+     "id": "1a248c2f4dbb9b454",
+     "name": "PEREZ REBOLLAR ELIUD APOLINAR",
+     "qrCode": "7499UM",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024109"
+    },
+    {
+     "id": "1a248c2f4dc782aad",
+     "name": "RESENDIZ RIOS AYLIN RAQUEL",
+     "qrCode": "8HRV7G",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024130"
+    },
+    {
+     "id": "1a248c2f4ddee3c1e",
+     "name": "RIVERA CABALLERO ESLY ELIZABETH",
+     "qrCode": "RT4EGY",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024131"
+    },
+    {
+     "id": "1a248c2f4dee99316",
+     "name": "ROJAS PELAEZ DIEGO ALEXANDER",
+     "qrCode": "X3HX7A",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024135"
+    },
+    {
+     "id": "1a248c2f4df878816",
+     "name": "SANCHEZ SANCHEZ EMILY AKANE",
+     "qrCode": "CEEB33",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024136"
+    },
+    {
+     "id": "1a248c2f4e0d26e36",
+     "name": "SANTOS SANTOS JESSICA CAMILA",
+     "qrCode": "E5JM2A",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024137"
+    },
+    {
+     "id": "1a248c2f4e1ec61b5",
+     "name": "VASQUEZ BARRIGA ROBERTO CARLOS",
+     "qrCode": "53VCEA",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024182"
+    },
+    {
+     "id": "1a248c2f4e2c4d2de",
+     "name": "VAZQUEZ XALA MARIA VICTORIA",
+     "qrCode": "7HDTHZ",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024187"
+    },
+    {
+     "id": "1a248c2f4e3b25885",
+     "name": "VENEGAS HERNANDEZ MARIA FERNANDA",
+     "qrCode": "GXZKQL",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024140"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {}
+  },
+  {
+   "id": "1a248c2f4e44d786a_t3",
+   "name": "PRIMERO B",
+   "subject": "Biología",
+   "grado": "1",
+   "trimestre": "3",
+   "students": [
+    {
+     "id": "1a248c2f4e575165e",
+     "name": "ACEVEDO SANCHEZ JOSUE",
+     "qrCode": "MGS7SZ",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024097"
+    },
+    {
+     "id": "1a248c2f4e6fe0df2",
+     "name": "CERQUEDA ALONSO MARJORIE YAMILETH",
+     "qrCode": "3PVQBY",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024098"
+    },
+    {
+     "id": "1a248c2f4e7dfca22",
+     "name": "CRUZ MARTINEZ JORGE ELIAND",
+     "qrCode": "HLE7W5",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024099"
+    },
+    {
+     "id": "1a248c2f4e82cec65",
+     "name": "DIAZ GARCIA JESHUA ANTHONY",
+     "qrCode": "C29KMJ",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024100"
+    },
+    {
+     "id": "1a248c2f4e9e53714",
+     "name": "GONZALEZ PEREZ MIGUEL ISAY",
+     "qrCode": "U2DMMG",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024101"
+    },
+    {
+     "id": "1a248c2f4ea140763",
+     "name": "LOPEZ HERNANDEZ ESMERALDA",
+     "qrCode": "XDAPQE",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024102"
+    },
+    {
+     "id": "1a248c2f4ebca23d1",
+     "name": "LOPEZ SANTIAGO XIMENA SOFIA",
+     "qrCode": "KPXW6D",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024103"
+    },
+    {
+     "id": "1a248c2f4ec7a5ae1",
+     "name": "MENDEZ GARCIA DIANA",
+     "qrCode": "NB4XC9",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024104"
+    },
+    {
+     "id": "1a248c2f4ed8bf1af",
+     "name": "MIJANGOS SANCHEZ NAIIA YUMITZI",
+     "qrCode": "PP8H7B",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024105"
+    },
+    {
+     "id": "1a248c2f4ee14f9e5",
+     "name": "MONTAÑO LOPEZ WILLIAM ALEXIS",
+     "qrCode": "RYX3ZD",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024106"
+    },
+    {
+     "id": "1a248c2f4efb4f444",
+     "name": "OROZCO AQUINO KIARA ITZAYANA",
+     "qrCode": "LVWUL7",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024107"
+    },
+    {
+     "id": "1a248c2f4f09aa3c8",
+     "name": "PERALTA ESTEVA IAN",
+     "qrCode": "ELUUGG",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024108"
+    },
+    {
+     "id": "1a248c2f4f18d3f22",
+     "name": "PEREZ REBOLLAR ELIUD APOLINAR",
+     "qrCode": "7499UM",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024109"
+    },
+    {
+     "id": "1a248c2f4f20aeeda",
+     "name": "RESENDIZ RIOS AYLIN RAQUEL",
+     "qrCode": "8HRV7G",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024130"
+    },
+    {
+     "id": "1a248c2f4f37fd113",
+     "name": "RIVERA CABALLERO ESLY ELIZABETH",
+     "qrCode": "RT4EGY",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024131"
+    },
+    {
+     "id": "1a248c2f4f4a5cb58",
+     "name": "ROJAS PELAEZ DIEGO ALEXANDER",
+     "qrCode": "X3HX7A",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024135"
+    },
+    {
+     "id": "1a248c2f4f54be6ce",
+     "name": "SANCHEZ SANCHEZ EMILY AKANE",
+     "qrCode": "CEEB33",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024136"
+    },
+    {
+     "id": "1a248c2f4f6b2c508",
+     "name": "SANTOS SANTOS JESSICA CAMILA",
+     "qrCode": "E5JM2A",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024137"
+    },
+    {
+     "id": "1a248c2f4f7e47316",
+     "name": "VASQUEZ BARRIGA ROBERTO CARLOS",
+     "qrCode": "53VCEA",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "M",
+     "matricula": "2024182"
+    },
+    {
+     "id": "1a248c2f4f8ed8377",
+     "name": "VAZQUEZ XALA MARIA VICTORIA",
+     "qrCode": "7HDTHZ",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024187"
+    },
+    {
+     "id": "1a248c2f4f9ddd779",
+     "name": "VENEGAS HERNANDEZ MARIA FERNANDA",
+     "qrCode": "GXZKQL",
+     "grado": "1",
+     "seccion": "B",
+     "grupo": "B",
+     "gender": "F",
+     "matricula": "2024140"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {}
+  },
+  {
+   "id": "1a248c2f4fa5fac9b_t1",
+   "name": "PRIMERO C",
+   "subject": "Biología",
+   "grado": "1",
+   "trimestre": "1",
+   "students": [
+    {
+     "id": "1a248c2f4fb2f9fc9",
+     "name": "ANTONIO HERNANDEZ XIMENA",
+     "qrCode": "XY7YFH",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024110"
+    },
+    {
+     "id": "1a248c2f4fc518dd8",
+     "name": "CRUZ CANSECO LIA GUADALUPE",
+     "qrCode": "56QU6S",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024111"
+    },
+    {
+     "id": "1a248c2f4fdce2d72",
+     "name": "GARCIA ISIDRO JUAN PABLO",
+     "qrCode": "9C6H4H",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024112"
+    },
+    {
+     "id": "1a248c2f4fe15619f",
+     "name": "GARCIA RAMIREZ ESTEFANIA",
+     "qrCode": "L5Z7Q5",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024113"
+    },
+    {
+     "id": "1a248c2f4ff107845",
+     "name": "GOMEZ REYES HECTOR DE JESUS",
+     "qrCode": "R2V35E",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024114"
+    },
+    {
+     "id": "1a248c2f500c101e2",
+     "name": "HERNANDEZ RAFAEL EDGAR JOSUE",
+     "qrCode": "KLV9WE",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024115"
+    },
+    {
+     "id": "1a248c2f5012f87e1",
+     "name": "MARTINEZ AQUINO YATZIRI REGINA",
+     "qrCode": "XSWQ5R",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024116"
+    },
+    {
+     "id": "1a248c2f502dd9eea",
+     "name": "MARTINEZ BARRIOS ELISA NAOMI",
+     "qrCode": "TKSP8L",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024117"
+    },
+    {
+     "id": "1a248c2f50315af56",
+     "name": "MARTINEZ IGNACIO REYNA ISABEL",
+     "qrCode": "LKJX6W",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024118"
+    },
+    {
+     "id": "1a248c2f5049dc2c2",
+     "name": "MARTINEZ SANCHEZ DYLAN LEONEL",
+     "qrCode": "HJWLEF",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024119"
+    },
+    {
+     "id": "1a248c2f505def508",
+     "name": "MARTINEZ ZAVALETA BRANDON ISAAC",
+     "qrCode": "W7E7NX",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024120"
+    },
+    {
+     "id": "1a248c2f506a1af65",
+     "name": "OLVERA RIVERA ATZIN",
+     "qrCode": "8ZXVXS",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024121"
+    },
+    {
+     "id": "1a248c2f507b2ff53",
+     "name": "RAMIREZ BARRIOS HECTOR GABRIEL",
+     "qrCode": "EMBDJ5",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024122"
+    },
+    {
+     "id": "1a248c2f508094565",
+     "name": "RAMIREZ LOPEZ JOSE ANGEL",
+     "qrCode": "VD8TQL",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024123"
+    },
+    {
+     "id": "1a248c2f509df8688",
+     "name": "RAMOS GARCIA CAROLINE MICHELLE",
+     "qrCode": "F4KD4H",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024124"
+    },
+    {
+     "id": "1a248c2f50a9c3fd9",
+     "name": "RODRIGUEZ ORTIZ IRASELDA",
+     "qrCode": "YEWUGN",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024125"
+    },
+    {
+     "id": "1a248c2f50b352331",
+     "name": "SANTIAGO JUAREZ CRISTHOFER AXEL",
+     "qrCode": "TFM445",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024126"
+    },
+    {
+     "id": "1a248c2f50cb9007f",
+     "name": "SANTOS BUSTAMANTE EDGAR NEYMAR",
+     "qrCode": "VP9MG2",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024127"
+    },
+    {
+     "id": "1a248c2f50daccbc1",
+     "name": "SANTOS HERNANDEZ ANGEL EMILIANO",
+     "qrCode": "VKUTMW",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024128"
+    },
+    {
+     "id": "1a248c2f50e5e49c2",
+     "name": "SAUCEDO HERNANDEZ JULIO GAMALIEL",
+     "qrCode": "5EG6CB",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024129"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {
+    "1a248c2f4fb2f9fc9": "10",
+    "1a248c2f4fc518dd8": "7",
+    "1a248c2f4fdce2d72": "7",
+    "1a248c2f4fe15619f": "8",
+    "1a248c2f4ff107845": "9",
+    "1a248c2f500c101e2": "7",
+    "1a248c2f5012f87e1": "10",
+    "1a248c2f502dd9eea": "10",
+    "1a248c2f50315af56": "7",
+    "1a248c2f5049dc2c2": "10",
+    "1a248c2f505def508": "7",
+    "1a248c2f506a1af65": "9",
+    "1a248c2f507b2ff53": "9",
+    "1a248c2f508094565": "7",
+    "1a248c2f509df8688": "9",
+    "1a248c2f50a9c3fd9": "9",
+    "1a248c2f50b352331": "7",
+    "1a248c2f50cb9007f": "9",
+    "1a248c2f50daccbc1": "7",
+    "1a248c2f50e5e49c2": "9"
+   }
+  },
+  {
+   "id": "1a248c2f50fd2501e_t2",
+   "name": "PRIMERO C",
+   "subject": "Biología",
+   "grado": "1",
+   "trimestre": "2",
+   "students": [
+    {
+     "id": "1a248c2f510835f4e",
+     "name": "ANTONIO HERNANDEZ XIMENA",
+     "qrCode": "XY7YFH",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024110"
+    },
+    {
+     "id": "1a248c2f51157225e",
+     "name": "CRUZ CANSECO LIA GUADALUPE",
+     "qrCode": "56QU6S",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024111"
+    },
+    {
+     "id": "1a248c2f5126f20be",
+     "name": "GARCIA ISIDRO JUAN PABLO",
+     "qrCode": "9C6H4H",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024112"
+    },
+    {
+     "id": "1a248c2f513447c66",
+     "name": "GARCIA RAMIREZ ESTEFANIA",
+     "qrCode": "L5Z7Q5",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024113"
+    },
+    {
+     "id": "1a248c2f5145b108b",
+     "name": "GOMEZ REYES HECTOR DE JESUS",
+     "qrCode": "R2V35E",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024114"
+    },
+    {
+     "id": "1a248c2f5150dccc7",
+     "name": "HERNANDEZ RAFAEL EDGAR JOSUE",
+     "qrCode": "KLV9WE",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024115"
+    },
+    {
+     "id": "1a248c2f51674b593",
+     "name": "MARTINEZ AQUINO YATZIRI REGINA",
+     "qrCode": "XSWQ5R",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024116"
+    },
+    {
+     "id": "1a248c2f51783f5f3",
+     "name": "MARTINEZ BARRIOS ELISA NAOMI",
+     "qrCode": "TKSP8L",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024117"
+    },
+    {
+     "id": "1a248c2f5186433c5",
+     "name": "MARTINEZ IGNACIO REYNA ISABEL",
+     "qrCode": "LKJX6W",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024118"
+    },
+    {
+     "id": "1a248c2f519701056",
+     "name": "MARTINEZ SANCHEZ DYLAN LEONEL",
+     "qrCode": "HJWLEF",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024119"
+    },
+    {
+     "id": "1a248c2f51a3f3634",
+     "name": "MARTINEZ ZAVALETA BRANDON ISAAC",
+     "qrCode": "W7E7NX",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024120"
+    },
+    {
+     "id": "1a248c2f51b3349f6",
+     "name": "OLVERA RIVERA ATZIN",
+     "qrCode": "8ZXVXS",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024121"
+    },
+    {
+     "id": "1a248c2f51c9023a0",
+     "name": "RAMIREZ BARRIOS HECTOR GABRIEL",
+     "qrCode": "EMBDJ5",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024122"
+    },
+    {
+     "id": "1a248c2f51d2c6492",
+     "name": "RAMIREZ LOPEZ JOSE ANGEL",
+     "qrCode": "VD8TQL",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024123"
+    },
+    {
+     "id": "1a248c2f51ea328a0",
+     "name": "RAMOS GARCIA CAROLINE MICHELLE",
+     "qrCode": "F4KD4H",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024124"
+    },
+    {
+     "id": "1a248c2f51fe8b349",
+     "name": "RODRIGUEZ ORTIZ IRASELDA",
+     "qrCode": "YEWUGN",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024125"
+    },
+    {
+     "id": "1a248c2f520f5819e",
+     "name": "SANTIAGO JUAREZ CRISTHOFER AXEL",
+     "qrCode": "TFM445",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024126"
+    },
+    {
+     "id": "1a248c2f521a8b0a2",
+     "name": "SANTOS BUSTAMANTE EDGAR NEYMAR",
+     "qrCode": "VP9MG2",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024127"
+    },
+    {
+     "id": "1a248c2f522693b8d",
+     "name": "SANTOS HERNANDEZ ANGEL EMILIANO",
+     "qrCode": "VKUTMW",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024128"
+    },
+    {
+     "id": "1a248c2f52358b74f",
+     "name": "SAUCEDO HERNANDEZ JULIO GAMALIEL",
+     "qrCode": "5EG6CB",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024129"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {}
+  },
+  {
+   "id": "1a248c2f524daa307_t3",
+   "name": "PRIMERO C",
+   "subject": "Biología",
+   "grado": "1",
+   "trimestre": "3",
+   "students": [
+    {
+     "id": "1a248c2f525bd21dd",
+     "name": "ANTONIO HERNANDEZ XIMENA",
+     "qrCode": "XY7YFH",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024110"
+    },
+    {
+     "id": "1a248c2f526077af6",
+     "name": "CRUZ CANSECO LIA GUADALUPE",
+     "qrCode": "56QU6S",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024111"
+    },
+    {
+     "id": "1a248c2f527b8356a",
+     "name": "GARCIA ISIDRO JUAN PABLO",
+     "qrCode": "9C6H4H",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024112"
+    },
+    {
+     "id": "1a248c2f528a52f5c",
+     "name": "GARCIA RAMIREZ ESTEFANIA",
+     "qrCode": "L5Z7Q5",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024113"
+    },
+    {
+     "id": "1a248c2f529829b79",
+     "name": "GOMEZ REYES HECTOR DE JESUS",
+     "qrCode": "R2V35E",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024114"
+    },
+    {
+     "id": "1a248c2f52af94231",
+     "name": "HERNANDEZ RAFAEL EDGAR JOSUE",
+     "qrCode": "KLV9WE",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024115"
+    },
+    {
+     "id": "1a248c2f52bba89f3",
+     "name": "MARTINEZ AQUINO YATZIRI REGINA",
+     "qrCode": "XSWQ5R",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024116"
+    },
+    {
+     "id": "1a248c2f52cc79691",
+     "name": "MARTINEZ BARRIOS ELISA NAOMI",
+     "qrCode": "TKSP8L",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024117"
+    },
+    {
+     "id": "1a248c2f52d89169a",
+     "name": "MARTINEZ IGNACIO REYNA ISABEL",
+     "qrCode": "LKJX6W",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024118"
+    },
+    {
+     "id": "1a248c2f52e268d75",
+     "name": "MARTINEZ SANCHEZ DYLAN LEONEL",
+     "qrCode": "HJWLEF",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024119"
+    },
+    {
+     "id": "1a248c2f52f5432c7",
+     "name": "MARTINEZ ZAVALETA BRANDON ISAAC",
+     "qrCode": "W7E7NX",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024120"
+    },
+    {
+     "id": "1a248c2f530ab4570",
+     "name": "OLVERA RIVERA ATZIN",
+     "qrCode": "8ZXVXS",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024121"
+    },
+    {
+     "id": "1a248c2f53175c1e4",
+     "name": "RAMIREZ BARRIOS HECTOR GABRIEL",
+     "qrCode": "EMBDJ5",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024122"
+    },
+    {
+     "id": "1a248c2f53263e764",
+     "name": "RAMIREZ LOPEZ JOSE ANGEL",
+     "qrCode": "VD8TQL",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024123"
+    },
+    {
+     "id": "1a248c2f533e0a944",
+     "name": "RAMOS GARCIA CAROLINE MICHELLE",
+     "qrCode": "F4KD4H",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024124"
+    },
+    {
+     "id": "1a248c2f534b35374",
+     "name": "RODRIGUEZ ORTIZ IRASELDA",
+     "qrCode": "YEWUGN",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "F",
+     "matricula": "2024125"
+    },
+    {
+     "id": "1a248c2f535694304",
+     "name": "SANTIAGO JUAREZ CRISTHOFER AXEL",
+     "qrCode": "TFM445",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024126"
+    },
+    {
+     "id": "1a248c2f53693a6d8",
+     "name": "SANTOS BUSTAMANTE EDGAR NEYMAR",
+     "qrCode": "VP9MG2",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024127"
+    },
+    {
+     "id": "1a248c2f537777f67",
+     "name": "SANTOS HERNANDEZ ANGEL EMILIANO",
+     "qrCode": "VKUTMW",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024128"
+    },
+    {
+     "id": "1a248c2f5380358e0",
+     "name": "SAUCEDO HERNANDEZ JULIO GAMALIEL",
+     "qrCode": "5EG6CB",
+     "grado": "1",
+     "seccion": "C",
+     "grupo": "C",
+     "gender": "M",
+     "matricula": "2024129"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {}
+  },
+  {
+   "id": "1a248c2f539568a4a_t1",
+   "name": "PRIMERO D",
+   "subject": "Biología",
+   "grado": "1",
+   "trimestre": "1",
+   "students": [
+    {
+     "id": "1a248c2f53a455aaf",
+     "name": "AMBROSIO RIOS ASHANTY",
+     "qrCode": "YFTWB9",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024165"
+    },
+    {
+     "id": "1a248c2f53b3fb8f5",
+     "name": "ANTONIO TRUJILLO XIMENA YARETZI",
+     "qrCode": "KNLXL6",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024166"
+    },
+    {
+     "id": "1a248c2f53ca6708b",
+     "name": "BARRIOS JIMENEZ DANIEL SEBASTIAN",
+     "qrCode": "4M6KZ7",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024167"
+    },
+    {
+     "id": "1a248c2f53d09d1be",
+     "name": "CAMERAS LOPEZ JESUS EMMANUEL",
+     "qrCode": "WJT33G",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024169"
+    },
+    {
+     "id": "1a248c2f53e8facfd",
+     "name": "CORDOVA GARCIA PAULINA YAMILETH",
+     "qrCode": "JVRY7D",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024170"
+    },
+    {
+     "id": "1a248c2f53fbd68bd",
+     "name": "CORTES VASQUEZ BRYAN SAMUEL",
+     "qrCode": "XASDAV",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024171"
+    },
+    {
+     "id": "1a248c2f540a4c1c4",
+     "name": "HERNANDEZ HERNANDEZ FERNANDO",
+     "qrCode": "HQYFY8",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024172"
+    },
+    {
+     "id": "1a248c2f5410060ad",
+     "name": "JARQUIN JOSE KEVIN ADRIEL",
+     "qrCode": "MRL3QE",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024173"
+    },
+    {
+     "id": "1a248c2f5420a7b65",
+     "name": "JIMENEZ RUIZ REGINA",
+     "qrCode": "2C47UE",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024174"
+    },
+    {
+     "id": "1a248c2f543ef5803",
+     "name": "LEYVA ANTONIO URIEL ALEXANDER",
+     "qrCode": "522AX5",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024175"
+    },
+    {
+     "id": "1a248c2f544ebb65a",
+     "name": "LEYVA TORRES JULIE BRIGITTE",
+     "qrCode": "4E7M3E",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024176"
+    },
+    {
+     "id": "1a248c2f545802a1a",
+     "name": "LOPEZ CRUZ DIEGO JAFET",
+     "qrCode": "8R4J5N",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024178"
+    },
+    {
+     "id": "1a248c2f5460d41c8",
+     "name": "LOPEZ DIAZ NASLY DANAE",
+     "qrCode": "H7T4NH",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024179"
+    },
+    {
+     "id": "1a248c2f547ea518c",
+     "name": "LOPEZ MARTINEZ OLIVER EMMANUEL",
+     "qrCode": "KBJRVX",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024180"
+    },
+    {
+     "id": "1a248c2f5487f7a3d",
+     "name": "LOPEZ PEREZ ALFREDO IÑAKY",
+     "qrCode": "5M2JQQ",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024181"
+    },
+    {
+     "id": "1a248c2f5499a74ea",
+     "name": "MARTINEZ MARTINEZ DANISSA YAILEM",
+     "qrCode": "2SCXMH",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024300"
+    },
+    {
+     "id": "1a248c2f54a88d68b",
+     "name": "MARTINEZ SANTOS AMAIRANY YARETZI",
+     "qrCode": "3AFMK5",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024183"
+    },
+    {
+     "id": "1a248c2f54b6ebfeb",
+     "name": "MIGUEL RAMIREZ PERLA MIRIAM",
+     "qrCode": "L7GG7T",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024184"
+    },
+    {
+     "id": "1a248c2f54c423662",
+     "name": "PACHECO CORONA ZURIEL SANTIAGO",
+     "qrCode": "6YY733",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024185"
+    },
+    {
+     "id": "1a248c2f54da0a6cc",
+     "name": "PATRICIO SANDOVAL ADALY",
+     "qrCode": "RYNXV9",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024186"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {
+    "1a248c2f53a455aaf": "6",
+    "1a248c2f53b3fb8f5": "9",
+    "1a248c2f53ca6708b": "8",
+    "1a248c2f53d09d1be": "6",
+    "1a248c2f53e8facfd": "9",
+    "1a248c2f53fbd68bd": "6",
+    "1a248c2f540a4c1c4": "10",
+    "1a248c2f5410060ad": "7",
+    "1a248c2f5420a7b65": "9",
+    "1a248c2f543ef5803": "6",
+    "1a248c2f544ebb65a": "10",
+    "1a248c2f545802a1a": "8",
+    "1a248c2f5460d41c8": "7",
+    "1a248c2f547ea518c": "6",
+    "1a248c2f5487f7a3d": "8",
+    "1a248c2f5499a74ea": "6",
+    "1a248c2f54a88d68b": "7",
+    "1a248c2f54b6ebfeb": "7",
+    "1a248c2f54c423662": "6",
+    "1a248c2f54da0a6cc": "7"
+   }
+  },
+  {
+   "id": "1a248c2f54e75d07d_t2",
+   "name": "PRIMERO D",
+   "subject": "Biología",
+   "grado": "1",
+   "trimestre": "2",
+   "students": [
+    {
+     "id": "1a248c2f54fcab631",
+     "name": "AMBROSIO RIOS ASHANTY",
+     "qrCode": "YFTWB9",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024165"
+    },
+    {
+     "id": "1a248c2f55060f950",
+     "name": "ANTONIO TRUJILLO XIMENA YARETZI",
+     "qrCode": "KNLXL6",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024166"
+    },
+    {
+     "id": "1a248c2f551c9aae6",
+     "name": "BARRIOS JIMENEZ DANIEL SEBASTIAN",
+     "qrCode": "4M6KZ7",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024167"
+    },
+    {
+     "id": "1a248c2f55225c842",
+     "name": "CAMERAS LOPEZ JESUS EMMANUEL",
+     "qrCode": "WJT33G",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024169"
+    },
+    {
+     "id": "1a248c2f5536e7ff3",
+     "name": "CORDOVA GARCIA PAULINA YAMILETH",
+     "qrCode": "JVRY7D",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024170"
+    },
+    {
+     "id": "1a248c2f5544fbc0d",
+     "name": "CORTES VASQUEZ BRYAN SAMUEL",
+     "qrCode": "XASDAV",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024171"
+    },
+    {
+     "id": "1a248c2f555d31703",
+     "name": "HERNANDEZ HERNANDEZ FERNANDO",
+     "qrCode": "HQYFY8",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024172"
+    },
+    {
+     "id": "1a248c2f5564e4e6e",
+     "name": "JARQUIN JOSE KEVIN ADRIEL",
+     "qrCode": "MRL3QE",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024173"
+    },
+    {
+     "id": "1a248c2f557a2cd00",
+     "name": "JIMENEZ RUIZ REGINA",
+     "qrCode": "2C47UE",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024174"
+    },
+    {
+     "id": "1a248c2f558f5c52a",
+     "name": "LEYVA ANTONIO URIEL ALEXANDER",
+     "qrCode": "522AX5",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024175"
+    },
+    {
+     "id": "1a248c2f55930e06b",
+     "name": "LEYVA TORRES JULIE BRIGITTE",
+     "qrCode": "4E7M3E",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024176"
+    },
+    {
+     "id": "1a248c2f55a1df44f",
+     "name": "LOPEZ CRUZ DIEGO JAFET",
+     "qrCode": "8R4J5N",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024178"
+    },
+    {
+     "id": "1a248c2f55b4f8da8",
+     "name": "LOPEZ DIAZ NASLY DANAE",
+     "qrCode": "H7T4NH",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024179"
+    },
+    {
+     "id": "1a248c2f55cf08cc4",
+     "name": "LOPEZ MARTINEZ OLIVER EMMANUEL",
+     "qrCode": "KBJRVX",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024180"
+    },
+    {
+     "id": "1a248c2f55d2a61ac",
+     "name": "LOPEZ PEREZ ALFREDO IÑAKY",
+     "qrCode": "5M2JQQ",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024181"
+    },
+    {
+     "id": "1a248c2f55ec42c3d",
+     "name": "MARTINEZ MARTINEZ DANISSA YAILEM",
+     "qrCode": "2SCXMH",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024300"
+    },
+    {
+     "id": "1a248c2f55f89adc3",
+     "name": "MARTINEZ SANTOS AMAIRANY YARETZI",
+     "qrCode": "3AFMK5",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024183"
+    },
+    {
+     "id": "1a248c2f560b3eff0",
+     "name": "MIGUEL RAMIREZ PERLA MIRIAM",
+     "qrCode": "L7GG7T",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024184"
+    },
+    {
+     "id": "1a248c2f561edc81c",
+     "name": "PACHECO CORONA ZURIEL SANTIAGO",
+     "qrCode": "6YY733",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024185"
+    },
+    {
+     "id": "1a248c2f5626f46ac",
+     "name": "PATRICIO SANDOVAL ADALY",
+     "qrCode": "RYNXV9",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024186"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {}
+  },
+  {
+   "id": "1a248c2f563f62437_t3",
+   "name": "PRIMERO D",
+   "subject": "Biología",
+   "grado": "1",
+   "trimestre": "3",
+   "students": [
+    {
+     "id": "1a248c2f564474eaa",
+     "name": "AMBROSIO RIOS ASHANTY",
+     "qrCode": "YFTWB9",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024165"
+    },
+    {
+     "id": "1a248c2f565ac3345",
+     "name": "ANTONIO TRUJILLO XIMENA YARETZI",
+     "qrCode": "KNLXL6",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024166"
+    },
+    {
+     "id": "1a248c2f566520e4e",
+     "name": "BARRIOS JIMENEZ DANIEL SEBASTIAN",
+     "qrCode": "4M6KZ7",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024167"
+    },
+    {
+     "id": "1a248c2f567bf31a4",
+     "name": "CAMERAS LOPEZ JESUS EMMANUEL",
+     "qrCode": "WJT33G",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024169"
+    },
+    {
+     "id": "1a248c2f568e4afbe",
+     "name": "CORDOVA GARCIA PAULINA YAMILETH",
+     "qrCode": "JVRY7D",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024170"
+    },
+    {
+     "id": "1a248c2f5697ec860",
+     "name": "CORTES VASQUEZ BRYAN SAMUEL",
+     "qrCode": "XASDAV",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024171"
+    },
+    {
+     "id": "1a248c2f56ad88357",
+     "name": "HERNANDEZ HERNANDEZ FERNANDO",
+     "qrCode": "HQYFY8",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024172"
+    },
+    {
+     "id": "1a248c2f56b42ee90",
+     "name": "JARQUIN JOSE KEVIN ADRIEL",
+     "qrCode": "MRL3QE",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024173"
+    },
+    {
+     "id": "1a248c2f56cf80a6b",
+     "name": "JIMENEZ RUIZ REGINA",
+     "qrCode": "2C47UE",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024174"
+    },
+    {
+     "id": "1a248c2f56dfd13b4",
+     "name": "LEYVA ANTONIO URIEL ALEXANDER",
+     "qrCode": "522AX5",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024175"
+    },
+    {
+     "id": "1a248c2f56e86c0b2",
+     "name": "LEYVA TORRES JULIE BRIGITTE",
+     "qrCode": "4E7M3E",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024176"
+    },
+    {
+     "id": "1a248c2f56fee9ae0",
+     "name": "LOPEZ CRUZ DIEGO JAFET",
+     "qrCode": "8R4J5N",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024178"
+    },
+    {
+     "id": "1a248c2f570cab3d6",
+     "name": "LOPEZ DIAZ NASLY DANAE",
+     "qrCode": "H7T4NH",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024179"
+    },
+    {
+     "id": "1a248c2f571ca873c",
+     "name": "LOPEZ MARTINEZ OLIVER EMMANUEL",
+     "qrCode": "KBJRVX",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024180"
+    },
+    {
+     "id": "1a248c2f5724e27ea",
+     "name": "LOPEZ PEREZ ALFREDO IÑAKY",
+     "qrCode": "5M2JQQ",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024181"
+    },
+    {
+     "id": "1a248c2f5731d2ab3",
+     "name": "MARTINEZ MARTINEZ DANISSA YAILEM",
+     "qrCode": "2SCXMH",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024300"
+    },
+    {
+     "id": "1a248c2f574026560",
+     "name": "MARTINEZ SANTOS AMAIRANY YARETZI",
+     "qrCode": "3AFMK5",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024183"
+    },
+    {
+     "id": "1a248c2f57557caf7",
+     "name": "MIGUEL RAMIREZ PERLA MIRIAM",
+     "qrCode": "L7GG7T",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024184"
+    },
+    {
+     "id": "1a248c2f57676f782",
+     "name": "PACHECO CORONA ZURIEL SANTIAGO",
+     "qrCode": "6YY733",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "M",
+     "matricula": "2024185"
+    },
+    {
+     "id": "1a248c2f577f5893e",
+     "name": "PATRICIO SANDOVAL ADALY",
+     "qrCode": "RYNXV9",
+     "grado": "1",
+     "seccion": "D",
+     "grupo": "D",
+     "gender": "F",
+     "matricula": "2024186"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {}
+  },
+  {
+   "id": "1a248c2f578dfd326_t1",
+   "name": "PRIMERO E",
+   "subject": "Historia",
+   "grado": "1",
+   "trimestre": "1",
+   "students": [
+    {
+     "id": "1a248c2f579603e51",
+     "name": "ARRAZOLA JUAREZ CRISTOPHER DANIEL",
+     "qrCode": "EWPLR4",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024061"
+    },
+    {
+     "id": "1a248c2f57a51e47c",
+     "name": "ARREOLA RAMIREZ AYLLIN XIMENA",
+     "qrCode": "E83ZRH",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024062"
+    },
+    {
+     "id": "1a248c2f57bded8cd",
+     "name": "BAUTISTA JIMENEZ FERNANDA YAMILETH",
+     "qrCode": "ASKFSQ",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024063"
+    },
+    {
+     "id": "1a248c2f57c1be7de",
+     "name": "BOURGUET GARCIA MATEO ANTONIO",
+     "qrCode": "F2EDAK",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024064"
+    },
+    {
+     "id": "1a248c2f57dc4428d",
+     "name": "CRUZ AGUILAR DIEGO GAEL",
+     "qrCode": "5NNQKQ",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024066"
+    },
+    {
+     "id": "1a248c2f57eecda85",
+     "name": "DIAZ TORIBIO ALEJANDRA SOLEDAD",
+     "qrCode": "3GS9L9",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024067"
+    },
+    {
+     "id": "1a248c2f57f59c871",
+     "name": "GARCIA AMBROSIO XIMENA MONSERRATH",
+     "qrCode": "BXXSTD",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024068"
+    },
+    {
+     "id": "1a248c2f580484e9a",
+     "name": "GARCIA HERNANDEZ MELANY EDEYBI",
+     "qrCode": "Y3RXSF",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024069"
+    },
+    {
+     "id": "1a248c2f581668243",
+     "name": "IBAÑEZ SUMANO MONSERRAT",
+     "qrCode": "8XS7XB",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024070"
+    },
+    {
+     "id": "1a248c2f582647178",
+     "name": "JACINTO ARGUELLES YAEL ROLANDO",
+     "qrCode": "ZJT3FB",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024071"
+    },
+    {
+     "id": "1a248c2f5836b49ec",
+     "name": "JACINTO HERNANDEZ MIGUEL",
+     "qrCode": "FSCWMV",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024072"
+    },
+    {
+     "id": "1a248c2f58483340b",
+     "name": "LOPEZ GONZALEZ ARELI ESTRELLA",
+     "qrCode": "XAHLKM",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024073"
+    },
+    {
+     "id": "1a248c2f585709b04",
+     "name": "LOPEZ MARTINEZ SOFIA KAREN",
+     "qrCode": "8XXAJ6",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024074"
+    },
+    {
+     "id": "1a248c2f58688a87f",
+     "name": "MARTINEZ MARTINEZ BRUNO GAEL",
+     "qrCode": "X9JUJS",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024075"
+    },
+    {
+     "id": "1a248c2f587ff5507",
+     "name": "MARTINEZ RIOS DEVORA VALENTINA",
+     "qrCode": "GY5PSB",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024076"
+    },
+    {
+     "id": "1a248c2f588a2bac1",
+     "name": "MENDOZA SANCHEZ ANDREA ALEJANDRA",
+     "qrCode": "59KGG8",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024077"
+    },
+    {
+     "id": "1a248c2f5893dcecd",
+     "name": "MONTERRUBIO JERONIMO FELIPE NEFTALI",
+     "qrCode": "SHD5AL",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024078"
+    },
+    {
+     "id": "1a248c2f58a87c84c",
+     "name": "PALACIOS IBAÑEZ GABRIEL ABRAHAM",
+     "qrCode": "4DPW59",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024079"
+    },
+    {
+     "id": "1a248c2f58b97db20",
+     "name": "RAMIREZ AIMEE AALIAH",
+     "qrCode": "VZK3DZ",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024080"
+    },
+    {
+     "id": "1a248c2f58c1ca5fc",
+     "name": "RAMIREZ RIVERA ALEJANDRO",
+     "qrCode": "EDCHSZ",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024081"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {
+    "1a248c2f579603e51": "9",
+    "1a248c2f57a51e47c": "8",
+    "1a248c2f57bded8cd": "8",
+    "1a248c2f57c1be7de": "10",
+    "1a248c2f57dc4428d": "10",
+    "1a248c2f57eecda85": "9",
+    "1a248c2f57f59c871": "8",
+    "1a248c2f580484e9a": "9",
+    "1a248c2f581668243": "6",
+    "1a248c2f582647178": "8",
+    "1a248c2f5836b49ec": "8",
+    "1a248c2f58483340b": "7",
+    "1a248c2f585709b04": "9",
+    "1a248c2f58688a87f": "7",
+    "1a248c2f587ff5507": "10",
+    "1a248c2f588a2bac1": "9",
+    "1a248c2f5893dcecd": "6",
+    "1a248c2f58a87c84c": "7",
+    "1a248c2f58b97db20": "10",
+    "1a248c2f58c1ca5fc": "8"
+   }
+  },
+  {
+   "id": "1a248c2f58d1a4dc7_t2",
+   "name": "PRIMERO E",
+   "subject": "Historia",
+   "grado": "1",
+   "trimestre": "2",
+   "students": [
+    {
+     "id": "1a248c2f58e403849",
+     "name": "ARRAZOLA JUAREZ CRISTOPHER DANIEL",
+     "qrCode": "EWPLR4",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024061"
+    },
+    {
+     "id": "1a248c2f58f4cbf91",
+     "name": "ARREOLA RAMIREZ AYLLIN XIMENA",
+     "qrCode": "E83ZRH",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024062"
+    },
+    {
+     "id": "1a248c2f5901c9c06",
+     "name": "BAUTISTA JIMENEZ FERNANDA YAMILETH",
+     "qrCode": "ASKFSQ",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024063"
+    },
+    {
+     "id": "1a248c2f591cbd9bb",
+     "name": "BOURGUET GARCIA MATEO ANTONIO",
+     "qrCode": "F2EDAK",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024064"
+    },
+    {
+     "id": "1a248c2f5926d4958",
+     "name": "CRUZ AGUILAR DIEGO GAEL",
+     "qrCode": "5NNQKQ",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024066"
+    },
+    {
+     "id": "1a248c2f59343dcb0",
+     "name": "DIAZ TORIBIO ALEJANDRA SOLEDAD",
+     "qrCode": "3GS9L9",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024067"
+    },
+    {
+     "id": "1a248c2f5946692f6",
+     "name": "GARCIA AMBROSIO XIMENA MONSERRATH",
+     "qrCode": "BXXSTD",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024068"
+    },
+    {
+     "id": "1a248c2f595577df4",
+     "name": "GARCIA HERNANDEZ MELANY EDEYBI",
+     "qrCode": "Y3RXSF",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024069"
+    },
+    {
+     "id": "1a248c2f596b3647d",
+     "name": "IBAÑEZ SUMANO MONSERRAT",
+     "qrCode": "8XS7XB",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024070"
+    },
+    {
+     "id": "1a248c2f5975b1eef",
+     "name": "JACINTO ARGUELLES YAEL ROLANDO",
+     "qrCode": "ZJT3FB",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024071"
+    },
+    {
+     "id": "1a248c2f598095083",
+     "name": "JACINTO HERNANDEZ MIGUEL",
+     "qrCode": "FSCWMV",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024072"
+    },
+    {
+     "id": "1a248c2f5990d062d",
+     "name": "LOPEZ GONZALEZ ARELI ESTRELLA",
+     "qrCode": "XAHLKM",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024073"
+    },
+    {
+     "id": "1a248c2f59a3c892b",
+     "name": "LOPEZ MARTINEZ SOFIA KAREN",
+     "qrCode": "8XXAJ6",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024074"
+    },
+    {
+     "id": "1a248c2f59b970a7c",
+     "name": "MARTINEZ MARTINEZ BRUNO GAEL",
+     "qrCode": "X9JUJS",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024075"
+    },
+    {
+     "id": "1a248c2f59cd1b631",
+     "name": "MARTINEZ RIOS DEVORA VALENTINA",
+     "qrCode": "GY5PSB",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024076"
+    },
+    {
+     "id": "1a248c2f59d071f06",
+     "name": "MENDOZA SANCHEZ ANDREA ALEJANDRA",
+     "qrCode": "59KGG8",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024077"
+    },
+    {
+     "id": "1a248c2f59e30074d",
+     "name": "MONTERRUBIO JERONIMO FELIPE NEFTALI",
+     "qrCode": "SHD5AL",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024078"
+    },
+    {
+     "id": "1a248c2f59f488ecc",
+     "name": "PALACIOS IBAÑEZ GABRIEL ABRAHAM",
+     "qrCode": "4DPW59",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024079"
+    },
+    {
+     "id": "1a248c2f5a0c0ce8a",
+     "name": "RAMIREZ AIMEE AALIAH",
+     "qrCode": "VZK3DZ",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024080"
+    },
+    {
+     "id": "1a248c2f5a1f6ed22",
+     "name": "RAMIREZ RIVERA ALEJANDRO",
+     "qrCode": "EDCHSZ",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024081"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {}
+  },
+  {
+   "id": "1a248c2f5a2b30415_t3",
+   "name": "PRIMERO E",
+   "subject": "Historia",
+   "grado": "1",
+   "trimestre": "3",
+   "students": [
+    {
+     "id": "1a248c2f5a39fd4dc",
+     "name": "ARRAZOLA JUAREZ CRISTOPHER DANIEL",
+     "qrCode": "EWPLR4",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024061"
+    },
+    {
+     "id": "1a248c2f5a4c573e6",
+     "name": "ARREOLA RAMIREZ AYLLIN XIMENA",
+     "qrCode": "E83ZRH",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024062"
+    },
+    {
+     "id": "1a248c2f5a52122e8",
+     "name": "BAUTISTA JIMENEZ FERNANDA YAMILETH",
+     "qrCode": "ASKFSQ",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024063"
+    },
+    {
+     "id": "1a248c2f5a612c118",
+     "name": "BOURGUET GARCIA MATEO ANTONIO",
+     "qrCode": "F2EDAK",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024064"
+    },
+    {
+     "id": "1a248c2f5a73a2b03",
+     "name": "CRUZ AGUILAR DIEGO GAEL",
+     "qrCode": "5NNQKQ",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024066"
+    },
+    {
+     "id": "1a248c2f5a89dc2b6",
+     "name": "DIAZ TORIBIO ALEJANDRA SOLEDAD",
+     "qrCode": "3GS9L9",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024067"
+    },
+    {
+     "id": "1a248c2f5a92b4fbc",
+     "name": "GARCIA AMBROSIO XIMENA MONSERRATH",
+     "qrCode": "BXXSTD",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024068"
+    },
+    {
+     "id": "1a248c2f5aa9a2d70",
+     "name": "GARCIA HERNANDEZ MELANY EDEYBI",
+     "qrCode": "Y3RXSF",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024069"
+    },
+    {
+     "id": "1a248c2f5ab81233d",
+     "name": "IBAÑEZ SUMANO MONSERRAT",
+     "qrCode": "8XS7XB",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024070"
+    },
+    {
+     "id": "1a248c2f5ac59f28a",
+     "name": "JACINTO ARGUELLES YAEL ROLANDO",
+     "qrCode": "ZJT3FB",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024071"
+    },
+    {
+     "id": "1a248c2f5add146d5",
+     "name": "JACINTO HERNANDEZ MIGUEL",
+     "qrCode": "FSCWMV",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024072"
+    },
+    {
+     "id": "1a248c2f5aea2d9cc",
+     "name": "LOPEZ GONZALEZ ARELI ESTRELLA",
+     "qrCode": "XAHLKM",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024073"
+    },
+    {
+     "id": "1a248c2f5afe63ecf",
+     "name": "LOPEZ MARTINEZ SOFIA KAREN",
+     "qrCode": "8XXAJ6",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024074"
+    },
+    {
+     "id": "1a248c2f5b06d144a",
+     "name": "MARTINEZ MARTINEZ BRUNO GAEL",
+     "qrCode": "X9JUJS",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024075"
+    },
+    {
+     "id": "1a248c2f5b1ce0fc1",
+     "name": "MARTINEZ RIOS DEVORA VALENTINA",
+     "qrCode": "GY5PSB",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024076"
+    },
+    {
+     "id": "1a248c2f5b2d54590",
+     "name": "MENDOZA SANCHEZ ANDREA ALEJANDRA",
+     "qrCode": "59KGG8",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024077"
+    },
+    {
+     "id": "1a248c2f5b3f60347",
+     "name": "MONTERRUBIO JERONIMO FELIPE NEFTALI",
+     "qrCode": "SHD5AL",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024078"
+    },
+    {
+     "id": "1a248c2f5b4be1647",
+     "name": "PALACIOS IBAÑEZ GABRIEL ABRAHAM",
+     "qrCode": "4DPW59",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024079"
+    },
+    {
+     "id": "1a248c2f5b5359e36",
+     "name": "RAMIREZ AIMEE AALIAH",
+     "qrCode": "VZK3DZ",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "F",
+     "matricula": "2024080"
+    },
+    {
+     "id": "1a248c2f5b6c197b5",
+     "name": "RAMIREZ RIVERA ALEJANDRO",
+     "qrCode": "EDCHSZ",
+     "grado": "1",
+     "seccion": "E",
+     "grupo": "E",
+     "gender": "M",
+     "matricula": "2024081"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {}
+  },
+  {
+   "id": "1a248c2f5b769cf84_t1",
+   "name": "PRIMERO F",
+   "subject": "Historia",
+   "grado": "1",
+   "trimestre": "1",
+   "students": [
+    {
+     "id": "1a248c2f5b88f76b2",
+     "name": "ARRAZOLA CASTRO ABIGAIL",
+     "qrCode": "G3Q77L",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024233"
+    },
+    {
+     "id": "1a248c2f5b9d3b3b3",
+     "name": "CORTES PATRICIO ALAN EUTIMIO",
+     "qrCode": "4K2E2F",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024234"
+    },
+    {
+     "id": "1a248c2f5bab15f6f",
+     "name": "DOMINGUEZ LUIS ALEX SEBASTIAN",
+     "qrCode": "VFKKBF",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024235"
+    },
+    {
+     "id": "1a248c2f5bb5f936c",
+     "name": "GARCIA MARTINEZ JONATHAN GABRIEL",
+     "qrCode": "9FZQNB",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024236"
+    },
+    {
+     "id": "1a248c2f5bc8a59ed",
+     "name": "GOMEZ VAZQUEZ SASHA VALENTINA",
+     "qrCode": "R9YCMS",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024237"
+    },
+    {
+     "id": "1a248c2f5bd3285de",
+     "name": "GREGORIO ESCAMILLA ISAAC",
+     "qrCode": "Q4ZTZV",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024238"
+    },
+    {
+     "id": "1a248c2f5be1999ab",
+     "name": "JIMENEZ NERI MARIANA",
+     "qrCode": "3BFDXW",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024239"
+    },
+    {
+     "id": "1a248c2f5bf8b08f8",
+     "name": "MALDONADO RAMIREZ DAMIAN",
+     "qrCode": "L9ZNFE",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024240"
+    },
+    {
+     "id": "1a248c2f5c05b85c0",
+     "name": "MARTINEZ CORTEZ LUZ MARIA",
+     "qrCode": "SWEFWW",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024241"
+    },
+    {
+     "id": "1a248c2f5c166c259",
+     "name": "MARTINEZ FLORES CHRISTIAN JAHAZIEL",
+     "qrCode": "K4JXNN",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024242"
+    },
+    {
+     "id": "1a248c2f5c2861681",
+     "name": "MAYA PEREZ VANESA YAMILETH",
+     "qrCode": "6CFRRX",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024243"
+    },
+    {
+     "id": "1a248c2f5c33c3fe2",
+     "name": "OROZCO GARCIA ALONDRA YAZMIN",
+     "qrCode": "Z4UHEZ",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024244"
+    },
+    {
+     "id": "1a248c2f5c413670e",
+     "name": "ORTEGA BAEZ IVAN MATIAS",
+     "qrCode": "9HWDLG",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024245"
+    },
+    {
+     "id": "1a248c2f5c59caa75",
+     "name": "ROJAS AGUILAR FERNANDA ELIZABETH",
+     "qrCode": "Q2U2TB",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024246"
+    },
+    {
+     "id": "1a248c2f5c656495d",
+     "name": "RUIZ HILARIO KAREN MONSERRAT",
+     "qrCode": "3XVA26",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024248"
+    },
+    {
+     "id": "1a248c2f5c73b9f25",
+     "name": "SANTIAGO JUAREZ ANEL DE SINAI",
+     "qrCode": "9Q8DFW",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024249"
+    },
+    {
+     "id": "1a248c2f5c810d6b8",
+     "name": "VELASCO GONZALEZ DIANA LAURA",
+     "qrCode": "FTCY6W",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024250"
+    },
+    {
+     "id": "1a248c2f5c9dd2d9b",
+     "name": "VELASCO LOPEZ FERNANDO JESUS",
+     "qrCode": "H8YCJQ",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024251"
+    },
+    {
+     "id": "1a248c2f5ca009781",
+     "name": "ZARATE CARLOS ISAAC",
+     "qrCode": "WVJB3S",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024252"
+    },
+    {
+     "id": "1a248c2f5cb35acbd",
+     "name": "ZUÑIGA CARBAJAL ULISES",
+     "qrCode": "GECW5U",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024253"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {
+    "1a248c2f5b88f76b2": "8",
+    "1a248c2f5b9d3b3b3": "8",
+    "1a248c2f5bab15f6f": "6",
+    "1a248c2f5bb5f936c": "8",
+    "1a248c2f5bc8a59ed": "10",
+    "1a248c2f5bd3285de": "6",
+    "1a248c2f5be1999ab": "8",
+    "1a248c2f5bf8b08f8": "6",
+    "1a248c2f5c05b85c0": "8",
+    "1a248c2f5c166c259": "6",
+    "1a248c2f5c2861681": "8",
+    "1a248c2f5c33c3fe2": "6",
+    "1a248c2f5c413670e": "10",
+    "1a248c2f5c59caa75": "6",
+    "1a248c2f5c656495d": "8",
+    "1a248c2f5c73b9f25": "8",
+    "1a248c2f5c810d6b8": "9",
+    "1a248c2f5c9dd2d9b": "8",
+    "1a248c2f5ca009781": "6",
+    "1a248c2f5cb35acbd": "9"
+   }
+  },
+  {
+   "id": "1a248c2f5cca5b8a2_t2",
+   "name": "PRIMERO F",
+   "subject": "Historia",
+   "grado": "1",
+   "trimestre": "2",
+   "students": [
+    {
+     "id": "1a248c2f5cda33719",
+     "name": "ARRAZOLA CASTRO ABIGAIL",
+     "qrCode": "G3Q77L",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024233"
+    },
+    {
+     "id": "1a248c2f5ce35b58b",
+     "name": "CORTES PATRICIO ALAN EUTIMIO",
+     "qrCode": "4K2E2F",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024234"
+    },
+    {
+     "id": "1a248c2f5cf3e6b95",
+     "name": "DOMINGUEZ LUIS ALEX SEBASTIAN",
+     "qrCode": "VFKKBF",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024235"
+    },
+    {
+     "id": "1a248c2f5d0dc9553",
+     "name": "GARCIA MARTINEZ JONATHAN GABRIEL",
+     "qrCode": "9FZQNB",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024236"
+    },
+    {
+     "id": "1a248c2f5d18eacf6",
+     "name": "GOMEZ VAZQUEZ SASHA VALENTINA",
+     "qrCode": "R9YCMS",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024237"
+    },
+    {
+     "id": "1a248c2f5d20ecbf9",
+     "name": "GREGORIO ESCAMILLA ISAAC",
+     "qrCode": "Q4ZTZV",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024238"
+    },
+    {
+     "id": "1a248c2f5d34574f2",
+     "name": "JIMENEZ NERI MARIANA",
+     "qrCode": "3BFDXW",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024239"
+    },
+    {
+     "id": "1a248c2f5d420649f",
+     "name": "MALDONADO RAMIREZ DAMIAN",
+     "qrCode": "L9ZNFE",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024240"
+    },
+    {
+     "id": "1a248c2f5d577bcd8",
+     "name": "MARTINEZ CORTEZ LUZ MARIA",
+     "qrCode": "SWEFWW",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024241"
+    },
+    {
+     "id": "1a248c2f5d6921a02",
+     "name": "MARTINEZ FLORES CHRISTIAN JAHAZIEL",
+     "qrCode": "K4JXNN",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024242"
+    },
+    {
+     "id": "1a248c2f5d793f780",
+     "name": "MAYA PEREZ VANESA YAMILETH",
+     "qrCode": "6CFRRX",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024243"
+    },
+    {
+     "id": "1a248c2f5d8703547",
+     "name": "OROZCO GARCIA ALONDRA YAZMIN",
+     "qrCode": "Z4UHEZ",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024244"
+    },
+    {
+     "id": "1a248c2f5d9428932",
+     "name": "ORTEGA BAEZ IVAN MATIAS",
+     "qrCode": "9HWDLG",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024245"
+    },
+    {
+     "id": "1a248c2f5dab5fa05",
+     "name": "ROJAS AGUILAR FERNANDA ELIZABETH",
+     "qrCode": "Q2U2TB",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024246"
+    },
+    {
+     "id": "1a248c2f5db3e86d8",
+     "name": "RUIZ HILARIO KAREN MONSERRAT",
+     "qrCode": "3XVA26",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024248"
+    },
+    {
+     "id": "1a248c2f5dc22b15a",
+     "name": "SANTIAGO JUAREZ ANEL DE SINAI",
+     "qrCode": "9Q8DFW",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024249"
+    },
+    {
+     "id": "1a248c2f5dd2fe831",
+     "name": "VELASCO GONZALEZ DIANA LAURA",
+     "qrCode": "FTCY6W",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024250"
+    },
+    {
+     "id": "1a248c2f5de17a577",
+     "name": "VELASCO LOPEZ FERNANDO JESUS",
+     "qrCode": "H8YCJQ",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024251"
+    },
+    {
+     "id": "1a248c2f5df8a99f8",
+     "name": "ZARATE CARLOS ISAAC",
+     "qrCode": "WVJB3S",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024252"
+    },
+    {
+     "id": "1a248c2f5e0b6344b",
+     "name": "ZUÑIGA CARBAJAL ULISES",
+     "qrCode": "GECW5U",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024253"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {}
+  },
+  {
+   "id": "1a248c2f5e11633eb_t3",
+   "name": "PRIMERO F",
+   "subject": "Historia",
+   "grado": "1",
+   "trimestre": "3",
+   "students": [
+    {
+     "id": "1a248c2f5e245e1c1",
+     "name": "ARRAZOLA CASTRO ABIGAIL",
+     "qrCode": "G3Q77L",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024233"
+    },
+    {
+     "id": "1a248c2f5e31a5a00",
+     "name": "CORTES PATRICIO ALAN EUTIMIO",
+     "qrCode": "4K2E2F",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024234"
+    },
+    {
+     "id": "1a248c2f5e4af7c90",
+     "name": "DOMINGUEZ LUIS ALEX SEBASTIAN",
+     "qrCode": "VFKKBF",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024235"
+    },
+    {
+     "id": "1a248c2f5e5a573e2",
+     "name": "GARCIA MARTINEZ JONATHAN GABRIEL",
+     "qrCode": "9FZQNB",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024236"
+    },
+    {
+     "id": "1a248c2f5e679da6f",
+     "name": "GOMEZ VAZQUEZ SASHA VALENTINA",
+     "qrCode": "R9YCMS",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024237"
+    },
+    {
+     "id": "1a248c2f5e7b3cb53",
+     "name": "GREGORIO ESCAMILLA ISAAC",
+     "qrCode": "Q4ZTZV",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024238"
+    },
+    {
+     "id": "1a248c2f5e8afeb08",
+     "name": "JIMENEZ NERI MARIANA",
+     "qrCode": "3BFDXW",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024239"
+    },
+    {
+     "id": "1a248c2f5e9c680a9",
+     "name": "MALDONADO RAMIREZ DAMIAN",
+     "qrCode": "L9ZNFE",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024240"
+    },
+    {
+     "id": "1a248c2f5ea772323",
+     "name": "MARTINEZ CORTEZ LUZ MARIA",
+     "qrCode": "SWEFWW",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024241"
+    },
+    {
+     "id": "1a248c2f5eb6edae9",
+     "name": "MARTINEZ FLORES CHRISTIAN JAHAZIEL",
+     "qrCode": "K4JXNN",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024242"
+    },
+    {
+     "id": "1a248c2f5ece9a071",
+     "name": "MAYA PEREZ VANESA YAMILETH",
+     "qrCode": "6CFRRX",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024243"
+    },
+    {
+     "id": "1a248c2f5ed03d578",
+     "name": "OROZCO GARCIA ALONDRA YAZMIN",
+     "qrCode": "Z4UHEZ",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024244"
+    },
+    {
+     "id": "1a248c2f5eee887d9",
+     "name": "ORTEGA BAEZ IVAN MATIAS",
+     "qrCode": "9HWDLG",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024245"
+    },
+    {
+     "id": "1a248c2f5ef538303",
+     "name": "ROJAS AGUILAR FERNANDA ELIZABETH",
+     "qrCode": "Q2U2TB",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024246"
+    },
+    {
+     "id": "1a248c2f5f04739e0",
+     "name": "RUIZ HILARIO KAREN MONSERRAT",
+     "qrCode": "3XVA26",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024248"
+    },
+    {
+     "id": "1a248c2f5f1cec86e",
+     "name": "SANTIAGO JUAREZ ANEL DE SINAI",
+     "qrCode": "9Q8DFW",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024249"
+    },
+    {
+     "id": "1a248c2f5f2bfe83f",
+     "name": "VELASCO GONZALEZ DIANA LAURA",
+     "qrCode": "FTCY6W",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "F",
+     "matricula": "2024250"
+    },
+    {
+     "id": "1a248c2f5f315a933",
+     "name": "VELASCO LOPEZ FERNANDO JESUS",
+     "qrCode": "H8YCJQ",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024251"
+    },
+    {
+     "id": "1a248c2f5f42419ea",
+     "name": "ZARATE CARLOS ISAAC",
+     "qrCode": "WVJB3S",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024252"
+    },
+    {
+     "id": "1a248c2f5f5e41290",
+     "name": "ZUÑIGA CARBAJAL ULISES",
+     "qrCode": "GECW5U",
+     "grado": "1",
+     "seccion": "F",
+     "grupo": "F",
+     "gender": "M",
+     "matricula": "2024253"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {}
+  },
+  {
+   "id": "1a248c2f5f6131ff3_t1",
+   "name": "PRIMERO G",
+   "subject": "Historia",
+   "grado": "1",
+   "trimestre": "1",
+   "students": [
+    {
+     "id": "1a248c2f5f7725136",
+     "name": "ESTEBAN ANTONIO GABRIEL",
+     "qrCode": "4YDE6H",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "M",
+     "matricula": "2024374"
+    },
+    {
+     "id": "1a248c2f5f886c156",
+     "name": "FERNANDEZ BORJAS ARLET LILIANA",
+     "qrCode": "TGCPFB",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "F",
+     "matricula": "2024375"
+    },
+    {
+     "id": "1a248c2f5f9b995ce",
+     "name": "GONZALEZ DIAZ RAFAEL",
+     "qrCode": "C3BNTX",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "M",
+     "matricula": "2024376"
+    },
+    {
+     "id": "1a248c2f5fa00e405",
+     "name": "HERNANDEZ AGUILAR ANGEL EMMANUEL",
+     "qrCode": "8JURQX",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "M",
+     "matricula": "2024377"
+    },
+    {
+     "id": "1a248c2f5fb1e7c68",
+     "name": "HERNANDEZ AGUILAR LHESLY MARILE",
+     "qrCode": "2HR9KD",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "F",
+     "matricula": "2024378"
+    },
+    {
+     "id": "1a248c2f5fc2b841c",
+     "name": "LOPEZ SANCHEZ LUCCA",
+     "qrCode": "EPJ889",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "M",
+     "matricula": "2024379"
+    },
+    {
+     "id": "1a248c2f5fd06ee22",
+     "name": "PACHECO LOPEZ MARIA FERNANDA",
+     "qrCode": "5XAZXJ",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "F",
+     "matricula": "2024380"
+    },
+    {
+     "id": "1a248c2f5fe517fe2",
+     "name": "RUIZ BRENA JOSE LUIS",
+     "qrCode": "9WV8RS",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "M",
+     "matricula": "2024383"
+    },
+    {
+     "id": "1a248c2f5fff34cfe",
+     "name": "VASQUEZ IRVING ALEXIS",
+     "qrCode": "7WQ6AA",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "M",
+     "matricula": "2024477"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {
+    "1a248c2f5f7725136": "8",
+    "1a248c2f5f886c156": "8",
+    "1a248c2f5f9b995ce": "8",
+    "1a248c2f5fa00e405": "7",
+    "1a248c2f5fb1e7c68": "9",
+    "1a248c2f5fc2b841c": "9",
+    "1a248c2f5fd06ee22": "9",
+    "1a248c2f5fe517fe2": "9",
+    "1a248c2f5fff34cfe": "6"
+   }
+  },
+  {
+   "id": "1a248c2f600c01cee_t2",
+   "name": "PRIMERO G",
+   "subject": "Historia",
+   "grado": "1",
+   "trimestre": "2",
+   "students": [
+    {
+     "id": "1a248c2f601c0092d",
+     "name": "ESTEBAN ANTONIO GABRIEL",
+     "qrCode": "4YDE6H",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "M",
+     "matricula": "2024374"
+    },
+    {
+     "id": "1a248c2f602dff88a",
+     "name": "FERNANDEZ BORJAS ARLET LILIANA",
+     "qrCode": "TGCPFB",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "F",
+     "matricula": "2024375"
+    },
+    {
+     "id": "1a248c2f603bccea6",
+     "name": "GONZALEZ DIAZ RAFAEL",
+     "qrCode": "C3BNTX",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "M",
+     "matricula": "2024376"
+    },
+    {
+     "id": "1a248c2f604c0a031",
+     "name": "HERNANDEZ AGUILAR ANGEL EMMANUEL",
+     "qrCode": "8JURQX",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "M",
+     "matricula": "2024377"
+    },
+    {
+     "id": "1a248c2f605fa0ad7",
+     "name": "HERNANDEZ AGUILAR LHESLY MARILE",
+     "qrCode": "2HR9KD",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "F",
+     "matricula": "2024378"
+    },
+    {
+     "id": "1a248c2f606dcfee7",
+     "name": "LOPEZ SANCHEZ LUCCA",
+     "qrCode": "EPJ889",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "M",
+     "matricula": "2024379"
+    },
+    {
+     "id": "1a248c2f607ac482b",
+     "name": "PACHECO LOPEZ MARIA FERNANDA",
+     "qrCode": "5XAZXJ",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "F",
+     "matricula": "2024380"
+    },
+    {
+     "id": "1a248c2f608198e7f",
+     "name": "RUIZ BRENA JOSE LUIS",
+     "qrCode": "9WV8RS",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "M",
+     "matricula": "2024383"
+    },
+    {
+     "id": "1a248c2f60975b257",
+     "name": "VASQUEZ IRVING ALEXIS",
+     "qrCode": "7WQ6AA",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "M",
+     "matricula": "2024477"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {}
+  },
+  {
+   "id": "1a248c2f60a76188d_t3",
+   "name": "PRIMERO G",
+   "subject": "Historia",
+   "grado": "1",
+   "trimestre": "3",
+   "students": [
+    {
+     "id": "1a248c2f60be26d3b",
+     "name": "ESTEBAN ANTONIO GABRIEL",
+     "qrCode": "4YDE6H",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "M",
+     "matricula": "2024374"
+    },
+    {
+     "id": "1a248c2f60c19ca5c",
+     "name": "FERNANDEZ BORJAS ARLET LILIANA",
+     "qrCode": "TGCPFB",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "F",
+     "matricula": "2024375"
+    },
+    {
+     "id": "1a248c2f60d870636",
+     "name": "GONZALEZ DIAZ RAFAEL",
+     "qrCode": "C3BNTX",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "M",
+     "matricula": "2024376"
+    },
+    {
+     "id": "1a248c2f60e162095",
+     "name": "HERNANDEZ AGUILAR ANGEL EMMANUEL",
+     "qrCode": "8JURQX",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "M",
+     "matricula": "2024377"
+    },
+    {
+     "id": "1a248c2f60f7ba398",
+     "name": "HERNANDEZ AGUILAR LHESLY MARILE",
+     "qrCode": "2HR9KD",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "F",
+     "matricula": "2024378"
+    },
+    {
+     "id": "1a248c2f6103fa67b",
+     "name": "LOPEZ SANCHEZ LUCCA",
+     "qrCode": "EPJ889",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "M",
+     "matricula": "2024379"
+    },
+    {
+     "id": "1a248c2f6119e6338",
+     "name": "PACHECO LOPEZ MARIA FERNANDA",
+     "qrCode": "5XAZXJ",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "F",
+     "matricula": "2024380"
+    },
+    {
+     "id": "1a248c2f6125ecb44",
+     "name": "RUIZ BRENA JOSE LUIS",
+     "qrCode": "9WV8RS",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "M",
+     "matricula": "2024383"
+    },
+    {
+     "id": "1a248c2f613820e91",
+     "name": "VASQUEZ IRVING ALEXIS",
+     "qrCode": "7WQ6AA",
+     "grado": "1",
+     "seccion": "G",
+     "grupo": "G",
+     "gender": "M",
+     "matricula": "2024477"
+    }
+   ],
+   "activities": [],
+   "grades": {},
+   "conduct": {},
+   "hwStatus": {},
+   "manualAvg": {}
+  }
+ ],
+ "asistencia": {},
+ "informeConfig": {
+  "instituto": "INSTITUTO ESTATAL DE EDUCACIÓN PÚBLICA DE OAXACA",
+  "cct": "20DES01390",
+  "unidad": "UNIDAD DE EDUCACIÓN SECUNDARIA",
+  "tipoEscuelas": "ESCUELAS SECUNDARIAS GENERALES",
+  "zona": "",
+  "cicloEscolar": "2026-2027",
+  "turno": "MATUTINO",
+  "docente": "LUZ PERLA REBOLLAR CERVANTES",
+  "escuela": "21 DE NOVIEMBRE",
+  "asignatura": "BIOLOGÍA",
+  "admvo": "",
+  "supervisionZona": "",
+  "claveControl": "ES-372-126          20DES01390"
+ }
+}
