@@ -1,0 +1,1287 @@
+{
+ "tipo": "evaluacion",
+ "descripcion": "Historia 1er trimestre — Excel de la Mtra. Luz Perla",
+ "grupos": [
+  {
+   "clase": "PRIMERO G",
+   "materia": "Historia",
+   "trimestre": "1",
+   "criterios": [
+    {
+     "id": "act",
+     "n": "Actividades y trabajos",
+     "p": 25
+    },
+    {
+     "id": "cond",
+     "n": "Conducta",
+     "p": 10
+    },
+    {
+     "id": "mat",
+     "n": "Pasaporte (materiales)",
+     "p": 15
+    },
+    {
+     "id": "exp",
+     "n": "Exposición",
+     "p": 20
+    },
+    {
+     "id": "eva",
+     "n": "Evaluación (examen)",
+     "p": 30
+    }
+   ],
+   "actividades": [
+    {
+     "n": "Historia",
+     "crit": "act"
+    },
+    {
+     "n": "Historia de vida",
+     "crit": "act"
+    },
+    {
+     "n": "Prehistoria",
+     "crit": "act"
+    },
+    {
+     "n": "Evolución humana",
+     "crit": "act"
+    },
+    {
+     "n": "Hominización",
+     "crit": "act"
+    },
+    {
+     "n": "Edad de los metales",
+     "crit": "act"
+    },
+    {
+     "n": "Dibujo prehistórico",
+     "crit": "act"
+    },
+    {
+     "n": "Paleolítico",
+     "crit": "act"
+    },
+    {
+     "n": "Neolítico",
+     "crit": "act"
+    },
+    {
+     "n": "Mesopotamia",
+     "crit": "act"
+    },
+    {
+     "n": "China",
+     "crit": "act"
+    },
+    {
+     "n": "Conducta",
+     "crit": "cond"
+    },
+    {
+     "n": "Pasaporte",
+     "crit": "mat"
+    },
+    {
+     "n": "Exposición",
+     "crit": "exp"
+    },
+    {
+     "n": "Evaluación",
+     "crit": "eva"
+    }
+   ],
+   "alumnos": [
+    {
+     "codigo": "4YDE6H",
+     "nombre": "ESTEBAN ANTONIO GABRIEL",
+     "calif": {
+      "Historia de vida": 10,
+      "Prehistoria": 10,
+      "Hominización": 8,
+      "Edad de los metales": 10,
+      "Dibujo prehistórico": 10,
+      "Paleolítico": 10,
+      "Neolítico": 10,
+      "Conducta": 10,
+      "Exposición": 9,
+      "Evaluación": 6
+     }
+    },
+    {
+     "codigo": "TGCPFB",
+     "nombre": "FERNANDEZ BORJAS ARLET LILIANA",
+     "calif": {
+      "Historia": 10,
+      "Historia de vida": 8,
+      "Prehistoria": 10,
+      "Evolución humana": 10,
+      "Hominización": 10,
+      "Edad de los metales": 8,
+      "Dibujo prehistórico": 8,
+      "Paleolítico": 10,
+      "Neolítico": 10,
+      "China": 10,
+      "Conducta": 10,
+      "Pasaporte": 7,
+      "Exposición": 10,
+      "Evaluación": 5
+     }
+    },
+    {
+     "codigo": "C3BNTX",
+     "nombre": "GONZALEZ DIAZ RAFAEL",
+     "calif": {
+      "Evolución humana": 10,
+      "Conducta": 10,
+      "Pasaporte": 7,
+      "Evaluación": 10
+     }
+    },
+    {
+     "codigo": "8JURQX",
+     "nombre": "HERNANDEZ AGUILAR ANGEL EMMANUEL",
+     "calif": {
+      "Historia": 10,
+      "Prehistoria": 7,
+      "Edad de los metales": 10,
+      "Dibujo prehistórico": 10,
+      "Paleolítico": 8,
+      "Neolítico": 8,
+      "China": 7,
+      "Conducta": 10,
+      "Exposición": 8,
+      "Evaluación": 8.5
+     }
+    },
+    {
+     "codigo": "2HR9KD",
+     "nombre": "HERNANDEZ AGUILAR LHESLY MARILE",
+     "calif": {
+      "Historia": 10,
+      "Historia de vida": 10,
+      "Prehistoria": 10,
+      "Evolución humana": 8,
+      "Hominización": 8,
+      "Edad de los metales": 10,
+      "Dibujo prehistórico": 10,
+      "Paleolítico": 10,
+      "Neolítico": 10,
+      "Mesopotamia": 10,
+      "China": 7,
+      "Conducta": 10,
+      "Pasaporte": 8,
+      "Exposición": 7,
+      "Evaluación": 7
+     }
+    },
+    {
+     "codigo": "EPJ889",
+     "nombre": "LOPEZ SANCHEZ LUCCA",
+     "calif": {
+      "Historia": 10,
+      "Historia de vida": 8,
+      "Evolución humana": 8,
+      "Hominización": 9,
+      "Edad de los metales": 9,
+      "Dibujo prehistórico": 10,
+      "Paleolítico": 8,
+      "Neolítico": 8,
+      "Mesopotamia": 7,
+      "China": 7,
+      "Conducta": 10,
+      "Pasaporte": 6,
+      "Exposición": 9,
+      "Evaluación": 10
+     }
+    },
+    {
+     "codigo": "5XAZXJ",
+     "nombre": "PACHECO LOPEZ MARIA FERNANDA",
+     "calif": {
+      "Historia": 10,
+      "Historia de vida": 8,
+      "Prehistoria": 10,
+      "Evolución humana": 10,
+      "Hominización": 10,
+      "Edad de los metales": 10,
+      "Dibujo prehistórico": 10,
+      "Paleolítico": 10,
+      "Neolítico": 10,
+      "Mesopotamia": 7,
+      "China": 7,
+      "Conducta": 10,
+      "Pasaporte": 7,
+      "Exposición": 10,
+      "Evaluación": 5
+     }
+    },
+    {
+     "codigo": "9WV8RS",
+     "nombre": "RUIZ BRENA JOSE LUIS",
+     "calif": {
+      "Historia": 8,
+      "Historia de vida": 8,
+      "Prehistoria": 10,
+      "Evolución humana": 10,
+      "Hominización": 8,
+      "Edad de los metales": 10,
+      "Dibujo prehistórico": 10,
+      "Paleolítico": 10,
+      "Neolítico": 10,
+      "Mesopotamia": 7,
+      "China": 7,
+      "Conducta": 10,
+      "Pasaporte": 7,
+      "Exposición": 9,
+      "Evaluación": 8
+     }
+    },
+    {
+     "codigo": "7WQ6AA",
+     "nombre": "VASQUEZ IRVING ALEXIS",
+     "calif": {
+      "Conducta": 10,
+      "Exposición": 8,
+      "Evaluación": 6
+     }
+    }
+   ]
+  },
+  {
+   "clase": "PRIMERO E",
+   "materia": "Historia",
+   "trimestre": "1",
+   "criterios": [
+    {
+     "id": "act",
+     "n": "Actividades y trabajos",
+     "p": 25
+    },
+    {
+     "id": "cond",
+     "n": "Conducta",
+     "p": 10
+    },
+    {
+     "id": "mat",
+     "n": "Pasaporte (materiales)",
+     "p": 15
+    },
+    {
+     "id": "exp",
+     "n": "Exposición",
+     "p": 20
+    },
+    {
+     "id": "eva",
+     "n": "Evaluación (examen)",
+     "p": 30
+    }
+   ],
+   "actividades": [
+    {
+     "n": "Historia de vida",
+     "crit": "act"
+    },
+    {
+     "n": "Línea del tiempo",
+     "crit": "act"
+    },
+    {
+     "n": "Civilizaciones antiguas",
+     "crit": "act"
+    },
+    {
+     "n": "Escritura cuneiforme",
+     "crit": "act"
+    },
+    {
+     "n": "Zigurat",
+     "crit": "act"
+    },
+    {
+     "n": "Mesopotamia",
+     "crit": "act"
+    },
+    {
+     "n": "Egipto",
+     "crit": "act"
+    },
+    {
+     "n": "India",
+     "crit": "act"
+    },
+    {
+     "n": "China",
+     "crit": "act"
+    },
+    {
+     "n": "Grecia",
+     "crit": "act"
+    },
+    {
+     "n": "Roma",
+     "crit": "act"
+    },
+    {
+     "n": "Conducta",
+     "crit": "cond"
+    },
+    {
+     "n": "Pasaporte",
+     "crit": "mat"
+    },
+    {
+     "n": "Exposición",
+     "crit": "exp"
+    },
+    {
+     "n": "Evaluación",
+     "crit": "eva"
+    }
+   ],
+   "alumnos": [
+    {
+     "codigo": "EWPLR4",
+     "nombre": "ARRAZOLA JUAREZ CRISTOPHER DANIEL",
+     "calif": {
+      "Historia de vida": 10,
+      "Línea del tiempo": 10,
+      "Civilizaciones antiguas": 10,
+      "Escritura cuneiforme": 8,
+      "Zigurat": 8,
+      "Mesopotamia": 10,
+      "Egipto": 10,
+      "India": 10,
+      "China": 10,
+      "Grecia": 10,
+      "Roma": 10,
+      "Conducta": 10,
+      "Pasaporte": 7,
+      "Exposición": 9,
+      "Evaluación": 8
+     }
+    },
+    {
+     "codigo": "E83ZRH",
+     "nombre": "ARREOLA RAMIREZ AYLLIN XIMENA",
+     "calif": {
+      "Historia de vida": 9,
+      "Línea del tiempo": 10,
+      "Civilizaciones antiguas": 10,
+      "Escritura cuneiforme": 9,
+      "Zigurat": "NE",
+      "Mesopotamia": 8,
+      "Egipto": 8,
+      "India": 8,
+      "China": 10,
+      "Grecia": 9,
+      "Roma": 9,
+      "Conducta": 10,
+      "Pasaporte": 9,
+      "Exposición": 8,
+      "Evaluación": 7
+     }
+    },
+    {
+     "codigo": "ASKFSQ",
+     "nombre": "BAUTISTA JIMENEZ FERNANDA YAMILETH",
+     "calif": {
+      "Historia de vida": 10,
+      "Línea del tiempo": 10,
+      "Civilizaciones antiguas": 10,
+      "Escritura cuneiforme": 8,
+      "Zigurat": 8,
+      "Mesopotamia": 10,
+      "Egipto": 10,
+      "India": 10,
+      "China": 9,
+      "Grecia": 9,
+      "Roma": 8,
+      "Conducta": 10,
+      "Pasaporte": 8,
+      "Exposición": 9,
+      "Evaluación": 6
+     }
+    },
+    {
+     "codigo": "F2EDAK",
+     "nombre": "BOURGUET GARCIA MATEO ANTONIO",
+     "calif": {
+      "Historia de vida": 10,
+      "Línea del tiempo": 10,
+      "Civilizaciones antiguas": 10,
+      "Escritura cuneiforme": "NE",
+      "Zigurat": 10,
+      "Mesopotamia": 10,
+      "Egipto": 10,
+      "India": 5,
+      "China": 10,
+      "Grecia": "NE",
+      "Roma": "NE",
+      "Conducta": 10,
+      "Pasaporte": 8,
+      "Exposición": 10,
+      "Evaluación": 9
+     }
+    },
+    {
+     "codigo": "5NNQKQ",
+     "nombre": "CRUZ AGUILAR DIEGO GAEL",
+     "calif": {
+      "Historia de vida": 10,
+      "Línea del tiempo": 10,
+      "Civilizaciones antiguas": 10,
+      "Escritura cuneiforme": 8,
+      "Zigurat": 8,
+      "Mesopotamia": 10,
+      "Egipto": 10,
+      "India": 10,
+      "China": 9,
+      "Grecia": 10,
+      "Roma": 10,
+      "Conducta": 10,
+      "Pasaporte": 9,
+      "Exposición": 9,
+      "Evaluación": 9
+     }
+    },
+    {
+     "codigo": "3GS9L9",
+     "nombre": "DIAZ TORIBIO ALEJANDRA SOLEDAD",
+     "calif": {
+      "Historia de vida": 10,
+      "Línea del tiempo": 10,
+      "Civilizaciones antiguas": 10,
+      "Escritura cuneiforme": 10,
+      "Zigurat": 10,
+      "Mesopotamia": 10,
+      "Egipto": 10,
+      "India": 10,
+      "China": 10,
+      "Grecia": 10,
+      "Roma": 10,
+      "Conducta": 8,
+      "Pasaporte": 10,
+      "Exposición": 9,
+      "Evaluación": 8
+     }
+    },
+    {
+     "codigo": "BXXSTD",
+     "nombre": "GARCIA AMBROSIO XIMENA MONSERRATH",
+     "calif": {
+      "Historia de vida": 10,
+      "Línea del tiempo": 10,
+      "Civilizaciones antiguas": 10,
+      "Escritura cuneiforme": "NE",
+      "Zigurat": 8,
+      "Mesopotamia": 10,
+      "Egipto": 10,
+      "India": 10,
+      "China": "NE",
+      "Grecia": "NE",
+      "Roma": 10,
+      "Conducta": 8,
+      "Pasaporte": 10,
+      "Exposición": 7,
+      "Evaluación": 8
+     }
+    },
+    {
+     "codigo": "Y3RXSF",
+     "nombre": "GARCIA HERNANDEZ MELANY EDEYBI",
+     "calif": {
+      "Historia de vida": 10,
+      "Línea del tiempo": 10,
+      "Civilizaciones antiguas": 8,
+      "Escritura cuneiforme": 10,
+      "Zigurat": 10,
+      "Mesopotamia": 10,
+      "Egipto": 10,
+      "India": 10,
+      "China": 10,
+      "Grecia": 10,
+      "Roma": 10,
+      "Conducta": 10,
+      "Pasaporte": 10,
+      "Exposición": 8,
+      "Evaluación": 8
+     }
+    },
+    {
+     "codigo": "8XS7XB",
+     "nombre": "IBAÑEZ SUMANO MONSERRAT",
+     "calif": {
+      "Historia de vida": 10,
+      "Línea del tiempo": 10,
+      "Civilizaciones antiguas": 8,
+      "Escritura cuneiforme": "NE",
+      "Zigurat": 8,
+      "Mesopotamia": 6,
+      "Egipto": "NE",
+      "India": "NE",
+      "China": "NE",
+      "Grecia": "NE",
+      "Roma": "NE",
+      "Conducta": 10,
+      "Pasaporte": "NE",
+      "Exposición": 8,
+      "Evaluación": 7.5
+     }
+    },
+    {
+     "codigo": "ZJT3FB",
+     "nombre": "JACINTO ARGUELLES YAEL ROLANDO",
+     "calif": {
+      "Historia de vida": 10,
+      "Línea del tiempo": 10,
+      "Civilizaciones antiguas": 10,
+      "Escritura cuneiforme": 10,
+      "Zigurat": 10,
+      "Mesopotamia": 10,
+      "Egipto": 10,
+      "India": 10,
+      "China": 10,
+      "Grecia": 8,
+      "Roma": 8,
+      "Conducta": 10,
+      "Pasaporte": 8,
+      "Exposición": 5,
+      "Evaluación": 7
+     }
+    },
+    {
+     "codigo": "FSCWMV",
+     "nombre": "JACINTO HERNANDEZ MIGUEL",
+     "calif": {
+      "Historia de vida": 10,
+      "Línea del tiempo": 10,
+      "Civilizaciones antiguas": 8,
+      "Escritura cuneiforme": "NE",
+      "Zigurat": 8,
+      "Mesopotamia": 10,
+      "Egipto": 10,
+      "India": 10,
+      "China": 7,
+      "Grecia": 10,
+      "Roma": 10,
+      "Conducta": 8,
+      "Pasaporte": 8,
+      "Exposición": 8,
+      "Evaluación": 7
+     }
+    },
+    {
+     "codigo": "XAHLKM",
+     "nombre": "LOPEZ GONZALEZ ARELI ESTRELLA",
+     "calif": {
+      "Historia de vida": 10,
+      "Línea del tiempo": "NE",
+      "Civilizaciones antiguas": 9,
+      "Escritura cuneiforme": "NE",
+      "Zigurat": "NE",
+      "Mesopotamia": 7,
+      "Egipto": 7,
+      "India": 8,
+      "China": 9,
+      "Grecia": 7,
+      "Roma": 7,
+      "Conducta": 10,
+      "Pasaporte": 8,
+      "Exposición": "NE",
+      "Evaluación": 7.5
+     }
+    },
+    {
+     "codigo": "8XXAJ6",
+     "nombre": "LOPEZ MARTINEZ SOFIA KAREN",
+     "calif": {
+      "Historia de vida": 10,
+      "Línea del tiempo": 10,
+      "Civilizaciones antiguas": 10,
+      "Escritura cuneiforme": 8,
+      "Zigurat": 10,
+      "Mesopotamia": 10,
+      "Egipto": 10,
+      "India": 10,
+      "China": 10,
+      "Grecia": 10,
+      "Roma": 10,
+      "Conducta": 8,
+      "Pasaporte": 10,
+      "Exposición": 10,
+      "Evaluación": 8
+     }
+    },
+    {
+     "codigo": "X9JUJS",
+     "nombre": "MARTINEZ MARTINEZ BRUNO GAEL",
+     "calif": {
+      "Historia de vida": 10,
+      "Línea del tiempo": 10,
+      "Civilizaciones antiguas": 8,
+      "Escritura cuneiforme": 10,
+      "Zigurat": "NE",
+      "Mesopotamia": "NE",
+      "Egipto": "NE",
+      "India": "NE",
+      "China": "NE",
+      "Grecia": "NE",
+      "Roma": "NE",
+      "Conducta": 10,
+      "Pasaporte": 10,
+      "Exposición": 8,
+      "Evaluación": 6
+     }
+    },
+    {
+     "codigo": "GY5PSB",
+     "nombre": "MARTINEZ RIOS DEVORA VALENTINA",
+     "calif": {
+      "Historia de vida": 10,
+      "Línea del tiempo": 10,
+      "Civilizaciones antiguas": 8,
+      "Escritura cuneiforme": 8,
+      "Zigurat": "NE",
+      "Mesopotamia": 10,
+      "Egipto": 10,
+      "India": "NE",
+      "China": 8,
+      "Grecia": "NE",
+      "Roma": "NE",
+      "Conducta": 10,
+      "Pasaporte": 10,
+      "Exposición": 9,
+      "Evaluación": 10
+     }
+    },
+    {
+     "codigo": "59KGG8",
+     "nombre": "MENDOZA SANCHEZ ANDREA ALEJANDRA",
+     "calif": {
+      "Historia de vida": 10,
+      "Línea del tiempo": 10,
+      "Civilizaciones antiguas": 10,
+      "Escritura cuneiforme": "NE",
+      "Zigurat": "NE",
+      "Mesopotamia": 7,
+      "Egipto": "NE",
+      "India": 7,
+      "China": 9,
+      "Grecia": 8,
+      "Roma": "NE",
+      "Conducta": 8,
+      "Pasaporte": 7,
+      "Exposición": "NE",
+      "Evaluación": 10
+     }
+    },
+    {
+     "codigo": "SHD5AL",
+     "nombre": "MONTERRUBIO JERONIMO FELIPE NEFTALI",
+     "calif": {
+      "Historia de vida": "NE",
+      "Línea del tiempo": 8,
+      "Civilizaciones antiguas": "NE",
+      "Escritura cuneiforme": "NE",
+      "Zigurat": "NE",
+      "Mesopotamia": "NE",
+      "Egipto": "NE",
+      "India": "NE",
+      "China": "NE",
+      "Grecia": "NE",
+      "Roma": "NE",
+      "Conducta": 10,
+      "Pasaporte": "NE",
+      "Exposición": "NE",
+      "Evaluación": "NE"
+     }
+    },
+    {
+     "codigo": "4DPW59",
+     "nombre": "PALACIOS IBAÑEZ GABRIEL ABRAHAM",
+     "calif": {
+      "Historia de vida": "NE",
+      "Línea del tiempo": 8,
+      "Civilizaciones antiguas": 10,
+      "Escritura cuneiforme": "NE",
+      "Zigurat": 7,
+      "Mesopotamia": 7,
+      "Egipto": "NE",
+      "India": 7,
+      "China": 10,
+      "Grecia": "NE",
+      "Roma": "NE",
+      "Conducta": 10,
+      "Pasaporte": "NE",
+      "Exposición": 9,
+      "Evaluación": 8
+     }
+    },
+    {
+     "codigo": "VZK3DZ",
+     "nombre": "RAMIREZ AIMEE AALIAH",
+     "calif": {
+      "Historia de vida": 10,
+      "Línea del tiempo": 10,
+      "Civilizaciones antiguas": 10,
+      "Escritura cuneiforme": 10,
+      "Zigurat": 8,
+      "Mesopotamia": 10,
+      "Egipto": 10,
+      "India": 10,
+      "China": 10,
+      "Grecia": 10,
+      "Roma": 10,
+      "Conducta": 10,
+      "Pasaporte": 10,
+      "Exposición": 10,
+      "Evaluación": 10
+     }
+    },
+    {
+     "codigo": "EDCHSZ",
+     "nombre": "RAMIREZ RIVERA ALEJANDRO",
+     "calif": {
+      "Historia de vida": 10,
+      "Línea del tiempo": "NE",
+      "Civilizaciones antiguas": 8,
+      "Escritura cuneiforme": 8,
+      "Zigurat": 7,
+      "Mesopotamia": 9,
+      "Egipto": 10,
+      "India": 5,
+      "China": 9,
+      "Grecia": "NE",
+      "Roma": "NE",
+      "Conducta": 10,
+      "Pasaporte": 8,
+      "Exposición": 10,
+      "Evaluación": 7
+     }
+    }
+   ]
+  },
+  {
+   "clase": "PRIMERO F",
+   "materia": "Historia",
+   "trimestre": "1",
+   "criterios": [
+    {
+     "id": "act",
+     "n": "Actividades y trabajos",
+     "p": 25
+    },
+    {
+     "id": "cond",
+     "n": "Conducta",
+     "p": 10
+    },
+    {
+     "id": "mat",
+     "n": "Pasaporte (materiales)",
+     "p": 15
+    },
+    {
+     "id": "exp",
+     "n": "Exposición",
+     "p": 20
+    },
+    {
+     "id": "eva",
+     "n": "Evaluación (examen)",
+     "p": 30
+    }
+   ],
+   "actividades": [
+    {
+     "n": "Trabajo 1",
+     "crit": "act"
+    },
+    {
+     "n": "Trabajo 2",
+     "crit": "act"
+    },
+    {
+     "n": "Prehistoria",
+     "crit": "act"
+    },
+    {
+     "n": "Escritura cuneiforme",
+     "crit": "act"
+    },
+    {
+     "n": "Hominización",
+     "crit": "act"
+    },
+    {
+     "n": "Edad de los metales",
+     "crit": "act"
+    },
+    {
+     "n": "Mesopotamia",
+     "crit": "act"
+    },
+    {
+     "n": "India",
+     "crit": "act"
+    },
+    {
+     "n": "China",
+     "crit": "act"
+    },
+    {
+     "n": "Grecia",
+     "crit": "act"
+    },
+    {
+     "n": "Trabajo 11",
+     "crit": "act"
+    },
+    {
+     "n": "Conducta",
+     "crit": "cond"
+    },
+    {
+     "n": "Pasaporte",
+     "crit": "mat"
+    },
+    {
+     "n": "Exposición",
+     "crit": "exp"
+    },
+    {
+     "n": "Evaluación",
+     "crit": "eva"
+    }
+   ],
+   "alumnos": [
+    {
+     "codigo": "G3Q77L",
+     "nombre": "ARRAZOLA CASTRO ABIGAIL",
+     "calif": {
+      "Trabajo 1": 8,
+      "Trabajo 2": "NE",
+      "Prehistoria": 7,
+      "Escritura cuneiforme": "NE",
+      "Hominización": 8,
+      "Edad de los metales": 8,
+      "Mesopotamia": 8,
+      "India": 10,
+      "China": 10,
+      "Grecia": 9,
+      "Trabajo 11": 9,
+      "Conducta": 10,
+      "Pasaporte": 8,
+      "Exposición": 8,
+      "Evaluación": 5
+     }
+    },
+    {
+     "codigo": "4K2E2F",
+     "nombre": "CORTES PATRICIO ALAN EUTIMIO",
+     "calif": {
+      "Trabajo 1": 10,
+      "Trabajo 2": 10,
+      "Prehistoria": 10,
+      "Escritura cuneiforme": 7,
+      "Hominización": "NE",
+      "Edad de los metales": 10,
+      "Mesopotamia": "NE",
+      "India": "NE",
+      "China": "NE",
+      "Grecia": "NE",
+      "Trabajo 11": 8,
+      "Conducta": 10,
+      "Pasaporte": 8,
+      "Exposición": 9,
+      "Evaluación": 8
+     }
+    },
+    {
+     "codigo": "VFKKBF",
+     "nombre": "DOMINGUEZ LUIS ALEX SEBASTIAN",
+     "calif": {
+      "Trabajo 1": "NE",
+      "Trabajo 2": "NE",
+      "Prehistoria": 5,
+      "Escritura cuneiforme": "NE",
+      "Hominización": "NE",
+      "Edad de los metales": "NE",
+      "Mesopotamia": "NE",
+      "India": "NE",
+      "China": 7,
+      "Grecia": 9,
+      "Trabajo 11": 8,
+      "Conducta": 10,
+      "Pasaporte": "NE",
+      "Exposición": 8,
+      "Evaluación": 5
+     }
+    },
+    {
+     "codigo": "9FZQNB",
+     "nombre": "GARCIA MARTINEZ JONATHAN GABRIEL",
+     "calif": {
+      "Trabajo 1": "NE",
+      "Trabajo 2": "NE",
+      "Prehistoria": 10,
+      "Escritura cuneiforme": "NE",
+      "Hominización": 8,
+      "Edad de los metales": 10,
+      "Mesopotamia": 8,
+      "India": 10,
+      "China": 9,
+      "Grecia": 9,
+      "Trabajo 11": 8,
+      "Conducta": 10,
+      "Pasaporte": 9,
+      "Exposición": 10,
+      "Evaluación": 7
+     }
+    },
+    {
+     "codigo": "R9YCMS",
+     "nombre": "GOMEZ VAZQUEZ SASHA VALENTINA",
+     "calif": {
+      "Trabajo 1": 10,
+      "Trabajo 2": 10,
+      "Prehistoria": 10,
+      "Escritura cuneiforme": 10,
+      "Hominización": 10,
+      "Edad de los metales": 10,
+      "Mesopotamia": 10,
+      "India": 10,
+      "China": 10,
+      "Grecia": 10,
+      "Trabajo 11": 10,
+      "Conducta": 8,
+      "Pasaporte": 10,
+      "Exposición": 8,
+      "Evaluación": 10
+     }
+    },
+    {
+     "codigo": "Q4ZTZV",
+     "nombre": "GREGORIO ESCAMILLA ISAAC",
+     "calif": {
+      "Trabajo 1": "NE",
+      "Trabajo 2": "NE",
+      "Prehistoria": "NE",
+      "Escritura cuneiforme": "NE",
+      "Hominización": 8,
+      "Edad de los metales": "NE",
+      "Mesopotamia": 8,
+      "India": "NE",
+      "China": "NE",
+      "Grecia": 8,
+      "Trabajo 11": 8,
+      "Conducta": 10,
+      "Pasaporte": "NE",
+      "Exposición": 8,
+      "Evaluación": 6
+     }
+    },
+    {
+     "codigo": "3BFDXW",
+     "nombre": "JIMENEZ NERI MARIANA",
+     "calif": {
+      "Trabajo 1": 10,
+      "Trabajo 2": "NE",
+      "Prehistoria": 10,
+      "Escritura cuneiforme": "NE",
+      "Hominización": 8,
+      "Edad de los metales": "NE",
+      "Mesopotamia": 8,
+      "India": 10,
+      "China": 10,
+      "Grecia": "NE",
+      "Trabajo 11": "NE",
+      "Conducta": 8,
+      "Pasaporte": 10,
+      "Exposición": 8,
+      "Evaluación": 7
+     }
+    },
+    {
+     "codigo": "L9ZNFE",
+     "nombre": "MALDONADO RAMIREZ DAMIAN",
+     "calif": {
+      "Trabajo 1": "NE",
+      "Trabajo 2": "NE",
+      "Prehistoria": 8,
+      "Escritura cuneiforme": "NE",
+      "Hominización": "NE",
+      "Edad de los metales": "NE",
+      "Mesopotamia": 7,
+      "India": "NE",
+      "China": "NE",
+      "Grecia": "NE",
+      "Trabajo 11": 9,
+      "Conducta": 10,
+      "Pasaporte": "NE",
+      "Exposición": 8,
+      "Evaluación": 5
+     }
+    },
+    {
+     "codigo": "SWEFWW",
+     "nombre": "MARTINEZ CORTEZ LUZ MARIA",
+     "calif": {
+      "Trabajo 1": 10,
+      "Trabajo 2": 10,
+      "Prehistoria": 10,
+      "Escritura cuneiforme": 8,
+      "Hominización": 10,
+      "Edad de los metales": 10,
+      "Mesopotamia": 9,
+      "India": 8,
+      "China": 8,
+      "Grecia": 9,
+      "Trabajo 11": 9,
+      "Conducta": 10,
+      "Pasaporte": 8,
+      "Exposición": 9,
+      "Evaluación": 6
+     }
+    },
+    {
+     "codigo": "K4JXNN",
+     "nombre": "MARTINEZ FLORES CHRISTIAN JAHAZIEL",
+     "calif": {
+      "Trabajo 1": "NE",
+      "Trabajo 2": "NE",
+      "Prehistoria": 7,
+      "Escritura cuneiforme": "NE",
+      "Hominización": 8,
+      "Edad de los metales": "NE",
+      "Mesopotamia": "NE",
+      "India": 10,
+      "China": 5,
+      "Grecia": "NE",
+      "Conducta": 10,
+      "Pasaporte": 9,
+      "Exposición": 5,
+      "Evaluación": 5
+     }
+    },
+    {
+     "codigo": "6CFRRX",
+     "nombre": "MAYA PEREZ VANESA YAMILETH",
+     "calif": {
+      "Trabajo 1": 9,
+      "Trabajo 2": 10,
+      "Prehistoria": 7,
+      "Escritura cuneiforme": "NE",
+      "Hominización": 10,
+      "Edad de los metales": 10,
+      "Mesopotamia": 8,
+      "India": 10,
+      "China": 10,
+      "Grecia": 9,
+      "Trabajo 11": 8,
+      "Conducta": 8,
+      "Pasaporte": 10,
+      "Exposición": 9,
+      "Evaluación": 5
+     }
+    },
+    {
+     "codigo": "Z4UHEZ",
+     "nombre": "OROZCO GARCIA ALONDRA YAZMIN",
+     "calif": {
+      "Trabajo 1": "NE",
+      "Trabajo 2": 10,
+      "Prehistoria": "NE",
+      "Escritura cuneiforme": "NE",
+      "Hominización": "NE",
+      "Edad de los metales": 10,
+      "Mesopotamia": 9,
+      "India": 10,
+      "China": 10,
+      "Grecia": 8,
+      "Trabajo 11": 8,
+      "Conducta": 10,
+      "Pasaporte": "NE",
+      "Exposición": 9,
+      "Evaluación": 7
+     }
+    },
+    {
+     "codigo": "9HWDLG",
+     "nombre": "ORTEGA BAEZ IVAN MATIAS",
+     "calif": {
+      "Trabajo 1": 8,
+      "Trabajo 2": 6,
+      "Prehistoria": 10,
+      "Escritura cuneiforme": 10,
+      "Hominización": 10,
+      "Edad de los metales": 10,
+      "Mesopotamia": 9,
+      "India": 10,
+      "China": 10,
+      "Grecia": 9,
+      "Trabajo 11": 8,
+      "Conducta": 10,
+      "Pasaporte": 10,
+      "Exposición": 9,
+      "Evaluación": 10
+     }
+    },
+    {
+     "codigo": "Q2U2TB",
+     "nombre": "ROJAS AGUILAR FERNANDA ELIZABETH",
+     "calif": {
+      "Trabajo 1": 8,
+      "Trabajo 2": "NE",
+      "Prehistoria": "NE",
+      "Escritura cuneiforme": "NE",
+      "Hominización": 8,
+      "Edad de los metales": "NE",
+      "Mesopotamia": "NE",
+      "India": 10,
+      "China": "NE",
+      "Grecia": "NE",
+      "Trabajo 11": "NE",
+      "Conducta": 10,
+      "Pasaporte": 10,
+      "Exposición": 9,
+      "Evaluación": 5
+     }
+    },
+    {
+     "codigo": "3XVA26",
+     "nombre": "RUIZ HILARIO KAREN MONSERRAT",
+     "calif": {
+      "Trabajo 1": 8,
+      "Trabajo 2": 7,
+      "Prehistoria": 8,
+      "Escritura cuneiforme": 7,
+      "Hominización": 10,
+      "Edad de los metales": 10,
+      "Mesopotamia": 9,
+      "India": 10,
+      "China": 8,
+      "Grecia": 8,
+      "Trabajo 11": 10,
+      "Conducta": 10,
+      "Pasaporte": 10,
+      "Exposición": 8,
+      "Evaluación": 5
+     }
+    },
+    {
+     "codigo": "9Q8DFW",
+     "nombre": "SANTIAGO JUAREZ ANEL DE SINAI",
+     "calif": {
+      "Trabajo 1": 10,
+      "Trabajo 2": 10,
+      "Prehistoria": 8,
+      "Escritura cuneiforme": 8,
+      "Hominización": 10,
+      "Edad de los metales": 10,
+      "Mesopotamia": 8,
+      "India": 10,
+      "China": 10,
+      "Grecia": 8,
+      "Trabajo 11": 8,
+      "Conducta": 10,
+      "Pasaporte": 10,
+      "Exposición": 10,
+      "Evaluación": 5
+     }
+    },
+    {
+     "codigo": "FTCY6W",
+     "nombre": "VELASCO GONZALEZ DIANA LAURA",
+     "calif": {
+      "Trabajo 1": 10,
+      "Trabajo 2": 10,
+      "Prehistoria": 10,
+      "Escritura cuneiforme": "NE",
+      "Hominización": 10,
+      "Edad de los metales": 10,
+      "Mesopotamia": 9,
+      "India": 10,
+      "China": 10,
+      "Grecia": 8,
+      "Trabajo 11": 10,
+      "Conducta": 10,
+      "Pasaporte": 9,
+      "Exposición": 8,
+      "Evaluación": 9
+     }
+    },
+    {
+     "codigo": "H8YCJQ",
+     "nombre": "VELASCO LOPEZ FERNANDO JESUS",
+     "calif": {
+      "Trabajo 1": 8,
+      "Trabajo 2": 6,
+      "Prehistoria": 7,
+      "Escritura cuneiforme": "NE",
+      "Hominización": 10,
+      "Edad de los metales": 10,
+      "Mesopotamia": 8,
+      "India": "NE",
+      "China": 7,
+      "Grecia": 7,
+      "Trabajo 11": 9,
+      "Conducta": 10,
+      "Pasaporte": 8,
+      "Exposición": 9,
+      "Evaluación": 5
+     }
+    },
+    {
+     "codigo": "WVJB3S",
+     "nombre": "ZARATE CARLOS ISAAC",
+     "calif": {
+      "Trabajo 1": 8,
+      "Trabajo 2": 6,
+      "Prehistoria": 5,
+      "Escritura cuneiforme": "NE",
+      "Hominización": "NE",
+      "Edad de los metales": 5,
+      "Mesopotamia": 9,
+      "India": "NE",
+      "China": 6,
+      "Grecia": 7,
+      "Trabajo 11": "NE",
+      "Conducta": 8,
+      "Pasaporte": "NE",
+      "Exposición": 8,
+      "Evaluación": 7
+     }
+    },
+    {
+     "codigo": "GECW5U",
+     "nombre": "ZUÑIGA CARBAJAL ULISES",
+     "calif": {
+      "Trabajo 1": 8,
+      "Trabajo 2": 9,
+      "Prehistoria": 10,
+      "Escritura cuneiforme": 9,
+      "Hominización": 10,
+      "Edad de los metales": 10,
+      "Mesopotamia": 8,
+      "India": 10,
+      "China": 10,
+      "Grecia": 8,
+      "Trabajo 11": 10,
+      "Conducta": 8,
+      "Pasaporte": 10,
+      "Exposición": 9,
+      "Evaluación": 5
+     }
+    }
+   ]
+  }
+ ]
+}

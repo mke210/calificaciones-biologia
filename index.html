@@ -1973,7 +1973,9 @@ function renderGradesTab(container) {
 
   let html = `<div class="table-container"><div class="table-wrap" id="tableWrap"><table><thead><tr><th style="width:36px;min-width:36px;max-width:36px;text-align:center;padding:8px 4px;font-size:0.78rem;background:var(--ink);">#</th><th style="min-width:150px">Alumno</th>`;
   g.activities.forEach(a => {
-    html += `<th class="act-col"><div class="act-header-wrap"><div class="act-header-inner"><input class="col-header-input" value="${escHtml(a.name)}" onblur="renameActivity('${a.id}',this.value)" title="${escHtml(a.name)}" /></div></div></th>`;
+    const _cr = _critDeAct(g, a);
+    const _crTag = _cr ? `<div onclick="cambiarCriterioAct('${a.id}',event)" title="Rubro: ${escHtml(_cr.n)} (${_cr.p}%) — clic para cambiar" style="cursor:pointer;margin:0 auto 3px;width:22px;height:6px;border-radius:3px;background:${_critColor(g, _cr.id)}"></div>` : '';
+    html += `<th class="act-col"${_cr ? ` style="border-top:3px solid ${_critColor(g, _cr.id)}"` : ''}>${_crTag}<div class="act-header-wrap"><div class="act-header-inner"><input class="col-header-input" value="${escHtml(a.name)}" onblur="renameActivity('${a.id}',this.value)" title="${escHtml(a.name)}${_cr ? ' · ' + escHtml(_cr.n) : ''}" /></div></div></th>`;
   });
   html += `<th class="center" style="background:#2a3a2a;width:32px;min-width:32px;max-width:36px;padding:4px 2px;vertical-align:bottom;"><div style="display:flex;align-items:flex-end;justify-content:center;height:122px;"><div style="writing-mode:vertical-lr;white-space:nowrap;font-size:0.68rem;letter-spacing:0.03em;font-weight:600;line-height:1;color:#a0e0b0;">Calificación final</div></div></th><th class="conduct-th" style="vertical-align:bottom;padding:4px 2px;width:32px;min-width:32px;max-width:36px;"><div style="display:flex;align-items:flex-end;justify-content:center;height:122px;"><div style="writing-mode:vertical-lr;white-space:nowrap;font-size:0.68rem;letter-spacing:0.03em;font-weight:600;line-height:1;color:#f0c080;">Conducta 🚨</div></div></th><th style="width:44px;min-width:44px;text-align:center;vertical-align:middle;padding:4px 2px;font-size:0.78rem;color:#aaa" title="Activar / Pausar alumno">⏸</th></tr></thead><tbody>`;
 
@@ -2058,7 +2060,7 @@ function renderGradesTab(container) {
     <button class="btn btn-danger btn-sm" onclick="openDeleteActivityModal()">🗑️ Eliminar actividad</button>
     <button class="btn btn-danger btn-sm" onclick="deleteLastActivityConfirm()">✕ Quitar última actividad</button>
   </div>`;
-  container.innerHTML = aviso + html;
+  container.innerHTML = aviso + _barraPonderacionHTML(g) + html;
 
   // Sync horizontal scrollbar with table
   requestAnimationFrame(() => {
@@ -5566,6 +5568,8 @@ function calcAvg(g,sid){
   // Si hay promedio manual, usarlo
   if (!g.manualAvg) g.manualAvg = {};
   if (g.manualAvg[sid] !== undefined && g.manualAvg[sid] !== '') return _califFinal(parseFloat(g.manualAvg[sid]));
+  // Evaluación ponderada por rubros (ver módulo ⚖️ EVALUACIÓN PONDERADA)
+  if (_tieneCriterios(g)) { const vp = _promPonderado(g, sid); return vp === null ? null : _califFinal(vp); }
   let s=0,n=0;
   const totalActivities = g.activities.length;
   if(totalActivities===0) return null;
@@ -5874,6 +5878,16 @@ function addStudentRow(){
   const g=currentGroup(); if(!g){showToast('Selecciona un grupo primero','error');return;}
   openQuickModal('student');
 }
+// Selector de rubro en "Agregar actividad" (solo si el grupo tiene ponderación)
+function _qaCritHTML() {
+  const g = currentGroup();
+  if (!_tieneCriterios(g)) return '';
+  return `<div style="margin-top:14px">
+    <label style="display:block;font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;color:#888;margin-bottom:4px">⚖️ Rubro</label>
+    <select id="qaCrit" style="width:100%;padding:8px 10px;border:1.5px solid var(--border);border-radius:6px;font-size:0.88rem;font-family:'DM Sans',sans-serif">
+      ${g.criterios.map(c => `<option value="${escHtml(c.id)}">${escHtml(c.n)} (${c.p}%)</option>`).join('')}
+    </select></div>`;
+}
 function addActivity(){
   const g=currentGroup(); if(!g){showToast('Selecciona un grupo primero','error');return;}
   openQuickModal('activity');
@@ -5965,7 +5979,7 @@ function openQuickModal(type) {
         onblur="this.style.boxShadow='none'"
       />
       <div id="quickAddMultiHint" style="font-size:0.72rem;color:#bbb;margin-top:6px;min-height:18px"></div>
-      ${isStudent ? _quickAddStudentFieldsHtml() : ''}
+      ${isStudent ? _quickAddStudentFieldsHtml() : _qaCritHTML()}
       <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:20px;">
         <button onclick="closeQuickModal()"
           style="padding:9px 20px;border:1.5px solid var(--border);background:var(--cream);
@@ -6061,10 +6075,13 @@ function confirmQuickAdd(type) {
     showToast((names.length===1 ? `✅ Alumno agregado: ${names[0]}` : `✅ ${names.length} alumnos agregados`) + (destinos.length>1 ? ` (en ${destinos.length} trimestres)` : ''), 'success');
   } else {
     const ahora = new Date().toISOString();
+    const _selCrit = document.getElementById('qaCrit');
+    const _crit = _selCrit ? _selCrit.value : '';
     names.forEach(n => g.activities.push({
       id: Date.now().toString(36)+Math.random().toString(36).slice(2),
       name: n,
-      createdAt: ahora
+      createdAt: ahora,
+      ...(_crit ? { crit: _crit } : {})
     }));
     closeQuickModal();
     currentTab = 'calificaciones'; renderMain();
@@ -6225,7 +6242,7 @@ function _importFromModal() {
   const text = document.getElementById('_importTA').value.trim();
   document.getElementById('_importModal').remove();
   try {
-    _importApply(JSON.parse(text));
+    const _j = JSON.parse(text); if (_j && _j.tipo === 'evaluacion') _importarEvaluacion(_j); else _importApply(_j);
   } catch(err) {
     showToast('Error al importar: ' + err.message, 'error');
   }
@@ -6235,7 +6252,7 @@ function importData(event){
   const file = event.target.files[0]; if(!file) return;
   const reader = new FileReader();
   reader.onload = e => {
-    try { _importApply(JSON.parse(e.target.result)); }
+    try { const _j = JSON.parse(e.target.result); if (_j && _j.tipo === 'evaluacion') _importarEvaluacion(_j); else _importApply(_j); }
     catch(err) { showToast('Error al importar: ' + err.message, 'error'); }
   };
   reader.readAsText(file);
@@ -8806,6 +8823,225 @@ function fbRefreshUI() {
 }
 
 // ════════════════════════════════════════════════════════════════════════
+// ⚖️ EVALUACIÓN PONDERADA (rubros con porcentaje) — forma de evaluar de la
+// Mtra. Luz Perla. Cada grupo puede tener g.criterios = [{id, n, p}] (p = %)
+// y cada actividad a.crit = id del rubro.
+//   Calificación = Σ (promedio del rubro × %) / Σ % de los rubros que ya
+//   tienen actividades. Dentro de cada rubro, lo vacío o NE cuenta como 0
+//   (igual que en su Excel: SUMA(trabajos)×25/110).
+// Si el grupo no tiene rubros, se usa el promedio simple de siempre.
+// ════════════════════════════════════════════════════════════════════════
+const CRIT_COLORES = ['#2a6fdb', '#2a7a4b', '#b85c00', '#8e44ad', '#c8422a', '#0e7c86', '#7a5a00', '#555'];
+const CRIT_PLANTILLA_HISTORIA = [
+  { id: 'act',  n: 'Actividades y trabajos', p: 25 },
+  { id: 'cond', n: 'Conducta',               p: 10 },
+  { id: 'mat',  n: 'Pasaporte (materiales)', p: 15 },
+  { id: 'exp',  n: 'Exposición',             p: 20 },
+  { id: 'eva',  n: 'Evaluación (examen)',    p: 30 },
+];
+function _tieneCriterios(g) { return !!(g && Array.isArray(g.criterios) && g.criterios.length); }
+function _critColor(g, cid) { const i = (g.criterios || []).findIndex(c => c.id === cid); return CRIT_COLORES[(i < 0 ? 0 : i) % CRIT_COLORES.length]; }
+function _critDeAct(g, a) {
+  if (!_tieneCriterios(g)) return null;
+  return g.criterios.find(c => c.id === a.crit) || g.criterios[0];   // sin rubro → primer rubro
+}
+// Valor numérico de una celda (null = vacía)
+function _valorCelda(v) {
+  if (v === undefined || v === null || v === '') return null;
+  if (v === 'NE') return 0;
+  if (typeof v === 'string' && v.startsWith('T:')) { const f = parseFloat(v.slice(2)); return isNaN(f) ? null : f; }
+  if (typeof v === 'string' && v.startsWith('IN:')) { const f = parseFloat(v.slice(3)); return isNaN(f) ? null : f; }
+  const f = parseFloat(v); return isNaN(f) ? null : f;
+}
+// Desglose por rubro de un alumno: [{id, n, p, prom (0-10), puntos (sobre 100), nAct}]
+function _desglosePonderado(g, sid) {
+  if (!_tieneCriterios(g)) return null;
+  let alguna = false;
+  const filas = g.criterios.map(c => {
+    const acts = g.activities.filter(a => (_critDeAct(g, a) || {}).id === c.id);
+    let s = 0;
+    acts.forEach(a => { const v = _valorCelda(g.grades[sid + '_' + a.id]); if (v !== null) { s += v; alguna = true; } });
+    const prom = acts.length ? s / acts.length : null;
+    return { id: c.id, n: c.n, p: Number(c.p) || 0, nAct: acts.length, prom, puntos: prom === null ? null : prom * (Number(c.p) || 0) / 10 };
+  });
+  return { filas, alguna };
+}
+// Calificación ponderada sin redondear (0-10) o null
+function _promPonderado(g, sid) {
+  const d = _desglosePonderado(g, sid);
+  if (!d || !d.alguna) return null;
+  let tot = 0, pes = 0;
+  d.filas.forEach(f => { if (f.nAct) { tot += f.puntos; pes += f.p; } });
+  return pes > 0 ? (tot / pes) * 10 : null;
+}
+
+// ── Ventana para editar los rubros ──
+function abrirPonderacion() {
+  const g = currentGroup(); if (!g) return;
+  const lista = _tieneCriterios(g) ? JSON.parse(JSON.stringify(g.criterios)) : JSON.parse(JSON.stringify(CRIT_PLANTILLA_HISTORIA));
+  window._pondEdit = lista;
+  const old = document.getElementById('pondModal'); if (old) old.remove();
+  const m = document.createElement('div');
+  m.id = 'pondModal';
+  m.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,0.55);z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px';
+  m.innerHTML = `<div style="background:white;border-radius:12px;width:100%;max-width:520px;max-height:90vh;overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,0.3)">
+    <div style="background:var(--ink);color:white;padding:14px 18px;border-radius:12px 12px 0 0">
+      <div style="font-family:'DM Serif Display',serif;font-size:1.15rem">⚖️ Ponderación — ${escHtml(g.name)}</div>
+      <div style="font-size:0.75rem;opacity:0.6">${escHtml(g.subject || '')} · Rubros y porcentajes de la calificación</div>
+    </div>
+    <div style="padding:16px 18px">
+      <div id="pondFilas"></div>
+      <button onclick="_pondAgregar()" style="margin-top:6px;padding:6px 12px;background:var(--cream);border:1.5px dashed var(--border);border-radius:6px;font-family:inherit;font-size:0.8rem;font-weight:600;cursor:pointer">+ Agregar rubro</button>
+      <div id="pondTotal" style="margin-top:12px;font-weight:700;font-size:0.9rem"></div>
+      <div style="font-size:0.74rem;color:#888;margin-top:8px;line-height:1.5">Cada actividad pertenece a un rubro (se elige al crearla o tocando la etiqueta de color en su columna). Dentro de cada rubro, lo vacío o "NE" cuenta como 0.</div>
+      <label style="display:flex;align-items:center;gap:8px;margin-top:14px;font-size:0.84rem;cursor:pointer">
+        <input type="checkbox" id="pondTodos" checked> Aplicar a todos los grupos de <strong>${escHtml(g.subject || 'esta materia')}</strong> (los 3 trimestres)
+      </label>
+    </div>
+    <div style="display:flex;gap:8px;justify-content:space-between;padding:12px 18px;border-top:1.5px solid var(--border);flex-wrap:wrap">
+      <button onclick="_pondQuitar()" style="padding:8px 14px;background:none;border:1.5px solid #f5c0b5;color:#c8422a;border-radius:6px;font-family:inherit;font-size:0.8rem;font-weight:600;cursor:pointer">Quitar ponderación</button>
+      <div style="display:flex;gap:8px">
+        <button onclick="document.getElementById('pondModal').remove()" style="padding:8px 14px;background:none;border:1.5px solid var(--border);border-radius:6px;font-family:inherit;font-size:0.82rem;cursor:pointer">Cancelar</button>
+        <button onclick="_pondGuardar()" style="padding:8px 16px;background:var(--green);color:white;border:none;border-radius:6px;font-family:inherit;font-size:0.82rem;font-weight:700;cursor:pointer">✅ Guardar</button>
+      </div>
+    </div></div>`;
+  document.body.appendChild(m);
+  _pondPintar();
+}
+function _pondPintar() {
+  const box = document.getElementById('pondFilas'); if (!box) return;
+  const L = window._pondEdit || [];
+  box.innerHTML = L.map((c, i) => `<div style="display:flex;gap:8px;align-items:center;margin-bottom:8px">
+      <span style="width:12px;height:12px;border-radius:3px;background:${CRIT_COLORES[i % CRIT_COLORES.length]};flex-shrink:0"></span>
+      <input value="${escHtml(c.n)}" oninput="_pondEdit[${i}].n=this.value" style="flex:1;padding:7px 10px;border:1.5px solid var(--border);border-radius:6px;font-family:inherit;font-size:0.86rem">
+      <input type="number" min="0" max="100" value="${c.p}" oninput="_pondEdit[${i}].p=parseFloat(this.value)||0;_pondTotal()" style="width:70px;padding:7px 8px;border:1.5px solid var(--border);border-radius:6px;font-family:inherit;font-size:0.86rem;text-align:center"><span style="font-weight:700;color:#888">%</span>
+      <button onclick="_pondEdit.splice(${i},1);_pondPintar()" title="Quitar rubro" style="border:none;background:#fff0f0;color:#c8422a;border-radius:6px;padding:5px 8px;cursor:pointer">✕</button>
+    </div>`).join('');
+  _pondTotal();
+}
+function _pondTotal() {
+  const t = (window._pondEdit || []).reduce((a, c) => a + (Number(c.p) || 0), 0);
+  const el = document.getElementById('pondTotal');
+  if (el) el.innerHTML = `Total: <span style="color:${Math.abs(t - 100) < 0.01 ? 'var(--green)' : 'var(--danger)'}">${t}%</span>${Math.abs(t - 100) < 0.01 ? ' ✅' : ' — debe sumar 100%'}`;
+}
+function _pondAgregar() {
+  (window._pondEdit = window._pondEdit || []).push({ id: 'c' + Date.now().toString(36), n: 'Nuevo rubro', p: 0 });
+  _pondPintar();
+}
+function _pondDestinos(g) {
+  const todos = document.getElementById('pondTodos');
+  if (todos && todos.checked) return data.groups.filter(x => (x.subject || '') === (g.subject || ''));
+  return [g];
+}
+function _pondGuardar() {
+  const g = currentGroup(); if (!g) return;
+  const L = (window._pondEdit || []).filter(c => (c.n || '').trim());
+  const t = L.reduce((a, c) => a + (Number(c.p) || 0), 0);
+  if (!L.length) { showToast('Agrega al menos un rubro', 'error'); return; }
+  if (Math.abs(t - 100) > 0.01) { showToast('⚠️ Los porcentajes deben sumar 100% (ahora suman ' + t + '%)', 'error'); return; }
+  const destinos = _pondDestinos(g);
+  _snapshot();
+  destinos.forEach(x => {
+    x.criterios = L.map(c => ({ id: c.id, n: c.n.trim(), p: Number(c.p) }));
+    const ids = x.criterios.map(c => c.id);
+    (x.activities || []).forEach(a => { if (!ids.includes(a.crit)) a.crit = ids[0]; });
+  });
+  _guardarSinSnapshot();
+  document.getElementById('pondModal').remove();
+  renderMain();
+  showToast(`⚖️ Ponderación guardada en ${destinos.length} grupo${destinos.length !== 1 ? 's' : ''}`, 'success');
+}
+function _pondQuitar() {
+  const g = currentGroup(); if (!g) return;
+  const destinos = _pondDestinos(g);
+  if (!confirm(`¿Quitar la ponderación de ${destinos.length} grupo(s)? La calificación volverá a ser el promedio simple de las actividades.`)) return;
+  _snapshot();
+  destinos.forEach(x => { delete x.criterios; });
+  _guardarSinSnapshot();
+  document.getElementById('pondModal').remove();
+  renderMain();
+  showToast('Ponderación quitada', '');
+}
+// Cambiar el rubro de una actividad (clic en la etiqueta de su columna)
+function cambiarCriterioAct(aid, ev) {
+  if (ev) ev.stopPropagation();
+  const g = currentGroup(); if (!_tieneCriterios(g)) return;
+  const a = g.activities.find(x => x.id === aid); if (!a) return;
+  const old = document.getElementById('critPop'); if (old) old.remove();
+  const pop = document.createElement('div');
+  pop.id = 'critPop';
+  const r = ev && ev.target ? ev.target.getBoundingClientRect() : { left: 100, bottom: 100 };
+  pop.style.cssText = `position:fixed;left:${Math.min(r.left, window.innerWidth - 230)}px;top:${r.bottom + 4}px;background:white;border:1.5px solid var(--border);border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,0.18);z-index:9999;min-width:210px;overflow:hidden`;
+  pop.innerHTML = `<div style="padding:7px 12px;font-size:0.68rem;font-weight:700;text-transform:uppercase;color:#888;border-bottom:1px solid var(--border)">Rubro de "${escHtml(a.name)}"</div>` +
+    g.criterios.map(c => `<button onclick="_ponerCriterio('${aid}','${c.id}')" style="display:flex;align-items:center;gap:8px;width:100%;padding:8px 12px;background:${(a.crit || g.criterios[0].id) === c.id ? '#f5f0e8' : 'white'};border:none;font-family:inherit;font-size:0.82rem;cursor:pointer;text-align:left"><span style="width:10px;height:10px;border-radius:3px;background:${_critColor(g, c.id)}"></span>${escHtml(c.n)} <span style="margin-left:auto;color:#888">${c.p}%</span></button>`).join('');
+  document.body.appendChild(pop);
+  setTimeout(() => document.addEventListener('click', function cerrar(e) { if (!pop.contains(e.target)) { pop.remove(); document.removeEventListener('click', cerrar); } }), 0);
+}
+function _ponerCriterio(aid, cid) {
+  const g = currentGroup(); const a = g && g.activities.find(x => x.id === aid); if (!a) return;
+  _snapshot(); a.crit = cid; _guardarSinSnapshot();
+  const p = document.getElementById('critPop'); if (p) p.remove();
+  renderMain();
+}
+// Barra arriba de la tabla de calificaciones
+function _barraPonderacionHTML(g) {
+  if (!_tieneCriterios(g)) {
+    return `<div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap;font-size:0.8rem;color:#888">
+      <span>Calificación = promedio simple de las actividades.</span>
+      <button class="btn btn-sm" style="background:white;border:1.5px solid var(--border);color:var(--ink)" onclick="abrirPonderacion()">⚖️ Usar ponderación por rubros</button></div>`;
+  }
+  const t = g.criterios.reduce((a, c) => a + (Number(c.p) || 0), 0);
+  return `<div style="display:flex;align-items:center;gap:6px;margin-bottom:10px;flex-wrap:wrap;background:white;border:1.5px solid var(--border);border-radius:10px;padding:8px 12px">
+    <span style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;color:#888;margin-right:4px">⚖️ Ponderación</span>
+    ${g.criterios.map(c => { const n = g.activities.filter(a => (_critDeAct(g, a) || {}).id === c.id).length;
+      return `<span style="display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:20px;font-size:0.76rem;font-weight:700;color:white;background:${_critColor(g, c.id)}">${escHtml(c.n)} ${c.p}%<span style="opacity:0.75;font-weight:600">· ${n} act.</span></span>`; }).join('')}
+    ${Math.abs(t - 100) > 0.01 ? `<span style="color:var(--danger);font-weight:700;font-size:0.76rem">Suma ${t}%</span>` : ''}
+    <button class="btn btn-sm" style="margin-left:auto;background:white;border:1.5px solid var(--border);color:var(--ink)" onclick="abrirPonderacion()">✏️ Editar</button>
+  </div>`;
+}
+
+// ── Importar calificaciones detalladas (archivo de tipo "evaluacion") ──
+// Se AGREGAN a los grupos existentes (no borra nada): rubros, actividades y
+// calificaciones de cada alumno (se identifica por su código o su nombre).
+function _importarEvaluacion(imp) {
+  const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toUpperCase().replace(/[^A-Z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+  _snapshot();
+  let gruposOk = 0, califs = 0, actsNuevas = 0;
+  const faltan = [];
+  (imp.grupos || []).forEach(G => {
+    const destinos = data.groups.filter(g => norm(g.name) === norm(G.clase) && norm(g.subject) === norm(G.materia));
+    if (!destinos.length) { faltan.push(G.clase + ' (' + G.materia + ')'); return; }
+    // rubros en los 3 trimestres de esa clase
+    if (Array.isArray(G.criterios) && G.criterios.length) destinos.forEach(g => {
+      g.criterios = G.criterios.map(c => ({ id: c.id, n: c.n, p: c.p }));
+      const ids = g.criterios.map(c => c.id);
+      (g.activities || []).forEach(a => { if (!ids.includes(a.crit)) a.crit = ids[0]; });
+    });
+    const g = destinos.find(x => String(x.trimestre) === String(G.trimestre));
+    if (!g) { faltan.push(G.clase + ' T' + G.trimestre); return; }
+    gruposOk++;
+    const idPorNombre = {};
+    (G.actividades || []).forEach(A => {
+      let a = g.activities.find(x => norm(x.name) === norm(A.n));
+      if (!a) { a = { id: Date.now().toString(36) + Math.random().toString(36).slice(2), name: A.n, createdAt: new Date().toISOString() }; g.activities.push(a); actsNuevas++; }
+      if (A.crit) a.crit = A.crit;
+      idPorNombre[A.n] = a.id;
+    });
+    (G.alumnos || []).forEach(S => {
+      const s = g.students.find(x => S.codigo && x.qrCode === S.codigo) || g.students.find(x => norm(x.name) === norm(S.nombre));
+      if (!s) { faltan.push(S.nombre + ' (' + G.clase + ')'); return; }
+      Object.entries(S.calif || {}).forEach(([nomAct, v]) => {
+        const aid = idPorNombre[nomAct]; if (!aid) return;
+        g.grades[s.id + '_' + aid] = v; califs++;
+      });
+    });
+  });
+  _guardarSinSnapshot();
+  renderSidebar(); renderMain();
+  showToast(`📥 ${califs} calificaciones en ${gruposOk} grupo(s)${faltan.length ? ' · ⚠️ sin ubicar: ' + faltan.length : ''}. Presiona 💾 Guardar.`, faltan.length ? 'error' : 'success');
+  if (faltan.length) console.warn('[Importar evaluación] No se ubicaron:', faltan);
+}
+// ════════════════════════════════════════════════════════════════════════
 // 👪 PORTAL PARA PADRES — dentro de esta misma página
 // ────────────────────────────────────────────────────────────────────────
 // SEGURIDAD: los padres NO leen la base completa. Cada vez que la maestra
@@ -8843,7 +9079,8 @@ function _construirFichas() {
       if (!s.inactive) f.nombre = s.name;
       const acts = (g.activities || []).map(a => {
         const k = s.id + '_' + a.id, v = (g.grades || {})[k], hw = (g.hwStatus || {})[k] || {};
-        return { n: a.name, c: (v === undefined || v === null) ? '' : String(v), e: hw.status || '', nota: hw.note || '', t: _fichaFechaAct(a) };
+        const cr = _critDeAct(g, a);
+        return { n: a.name, c: (v === undefined || v === null) ? '' : String(v), e: hw.status || '', nota: hw.note || '', t: _fichaFechaAct(a), ...(cr ? { cr: cr.n } : {}) };
       });
       const c = (g.conduct || {})[s.id] || {};
       const inc = Array.isArray(c.incidents) ? c.incidents : (c.incidents && typeof c.incidents === 'object' ? Object.values(c.incidents) : []);
@@ -8851,6 +9088,8 @@ function _construirFichas() {
       f.clases.push({
         clase: g.name, materia: g.subject || '', trimestre: g.trimestre || '', baja: !!s.inactive,
         actividades: acts, promedio: avg === null ? null : avg,
+        manual: !!(g.manualAvg && g.manualAvg[s.id] !== undefined && g.manualAvg[s.id] !== ''),
+        rubros: (() => { const d = _desglosePonderado(g, s.id); return d ? d.filas.map(f => ({ n: f.n, p: f.p, nAct: f.nAct, prom: f.prom === null ? null : Math.round(f.prom * 100) / 100, pts: f.puntos === null ? null : Math.round(f.puntos * 100) / 100 })) : []; })(),
         conducta: { nivel: c.level || 0, incidentes: inc.filter(i => i && (i.text || i.date)).map(i => ({ f: i.date || '', t: i.text || '' })) },
       });
     });
@@ -9061,8 +9300,9 @@ function _ppCalif(f) {
       : `<span class="pp-big" style="color:${prom >= 9 ? '#047857' : prom >= 6 ? '#1e40af' : '#b91c1c'}">${escHtml(String(prom))}</span>`;
     h += `<div class="pp-card">
       <h4>📚 ${escHtml(c.materia || c.clase)} <span class="pp-chip" style="background:#f5f0e8;color:#555;border-color:#e0d8c8;font-size:0.68rem">${escHtml(_PP_TRIM_LBL[String(c.trimestre || '')] || '')}</span>${c.baja ? ' <span class="pp-chip" style="background:#fde8e4;color:#c8422a;border-color:#f5c0b5;font-size:0.68rem">BAJA</span>' : ''}</h4>
-      ${acts.length ? acts.map(a => `<div class="pp-row"><div class="pp-act">${escHtml(a.n)}${a.nota ? `<div class="pp-sub">📝 ${escHtml(a.nota)}</div>` : ''}</div>${_ppChip(a.c)}</div>`).join('') : '<div class="pp-sub" style="padding:6px 0">Todavía no hay actividades en este trimestre.</div>'}
-      <div class="pp-final"><div><div style="font-weight:700;font-size:0.86rem">Calificación del trimestre</div><div class="pp-sub">Promedio con todas las actividades</div></div>${promChip}</div>
+      ${acts.length ? acts.map(a => `<div class="pp-row"><div class="pp-act">${escHtml(a.n)}${a.cr && !a.cr.toLowerCase().startsWith(String(a.n).toLowerCase()) ? `<div class="pp-sub">${escHtml(a.cr)}</div>` : ''}${a.nota ? `<div class="pp-sub">📝 ${escHtml(a.nota)}</div>` : ''}</div>${_ppChip(a.c)}</div>`).join('') : '<div class="pp-sub" style="padding:6px 0">Todavía no hay actividades en este trimestre.</div>'}
+      ${c.manual ? '' : _ppRubrosHTML(c)}
+      <div class="pp-final"><div><div style="font-weight:700;font-size:0.86rem">Calificación del trimestre</div><div class="pp-sub">${c.manual ? 'Calificación asentada por la maestra' : ((c.rubros || []).length ? 'Suma de los rubros con su porcentaje' : 'Promedio con todas las actividades')}</div></div>${promChip}</div>
     </div>`;
   });
   h += `<div class="pp-card"><h4 style="font-size:0.82rem">🎨 ¿Qué significa cada color?</h4>
@@ -9073,6 +9313,21 @@ function _ppCalif(f) {
   return h;
 }
 
+// Tabla "¿Cómo se calcula?" cuando la maestra evalúa por rubros
+function _ppRubrosHTML(c) {
+  const R = (c.rubros || []).filter(r => r.nAct);
+  if (!R.length) return '';
+  const tot = R.reduce((a, r) => a + (r.pts || 0), 0), pes = R.reduce((a, r) => a + r.p, 0);
+  return `<div style="margin-top:12px;border:1.5px solid var(--border);border-radius:10px;overflow:hidden">
+    <div style="background:#f5f0e8;padding:7px 12px;font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;color:#666">⚖️ ¿Cómo se calcula?</div>
+    ${R.map(r => `<div style="display:grid;grid-template-columns:1fr 44px 56px;gap:6px;align-items:center;padding:7px 12px;border-top:1px solid var(--cream);font-size:0.82rem">
+      <div>${escHtml(r.n)}<div class="pp-sub">Promedio ${r.prom === null ? '—' : (Math.trunc(r.prom * 10) / 10)} de 10</div></div>
+      <div style="text-align:center;color:#888;font-weight:700">${r.p}%</div>
+      <div style="text-align:right;font-weight:800">${r.pts === null ? '—' : (Math.trunc(r.pts * 10) / 10)}<span style="color:#aaa;font-weight:600"> / ${r.p}</span></div></div>`).join('')}
+    <div style="display:grid;grid-template-columns:1fr 56px;padding:8px 12px;border-top:1.5px solid var(--border);font-size:0.84rem;font-weight:800;background:#fafaf7">
+      <div>Total${pes !== 100 ? ` (de ${pes} posibles)` : ''}</div><div style="text-align:right">${Math.trunc(tot * 10) / 10}<span style="color:#aaa;font-weight:600"> / ${pes}</span></div></div>
+  </div>`;
+}
 function _ppTareas(f) {
   let h = _ppTrimSelector(f, true);
   const filas = [];
